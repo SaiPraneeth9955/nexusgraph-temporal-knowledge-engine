@@ -60,6 +60,8 @@ Both the deterministic and Qwen-assisted pipelines recovered all 51 labeled enti
 
 The structured preflight exposed a grounding limitation. Qwen3 returned the correct answer in one fictional multi-hop case but cited only one of the two reference assertions. Qwen2.5-Coder cited both assertions for the answerable cases and also gave an unsupported answer on the unanswerable case. The earlier unconstrained run and its failures are preserved. [Schema-constrained trace](evidence/local-model.json) · [Unconstrained trace](evidence/local-model-unconstrained.json)
 
+The final local CLI run answered **West Basin** and cited both directed links for the typed dependency-to-region question. The same question exposed an incorrect but exact-span answer during development. The production graph check now requires both source IDs and verifies the answer against the path endpoint. [Live regression evidence](evidence/live-dependency-query.json)
+
 ## Workspaces and screenshots
 
 | Workspace | Workflow | Capture |

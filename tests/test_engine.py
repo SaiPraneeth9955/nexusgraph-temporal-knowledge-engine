@@ -159,3 +159,28 @@ def test_alias_dictionary_survives_restart(tmp_path):
     restarted = Store(path)
     restarted.ingest("notes", "Notes", TEXT.replace("Indigo Service", "IS"), "2024-01-01")
     assert restarted.graph("2024-04-01", "2024-04-01")["edges"][0]["to_name"] == "Indigo Service"
+
+def test_dependency_location_generation_checks_directed_chain(tmp_path, monkeypatch):
+    from nexusgraph import models
+
+    store = seed(tmp_path / "fixture.sqlite")
+    question = "Where does the storage service that Signal Relay depends on run?"
+
+    def incomplete(question, sources):
+        assert len(sources) == 2
+        assert all("North Quay" not in text for text in sources.values())
+        last = next(key for key, text in sources.items() if "West Basin" in text)
+        return {"status": "span-valid", "answer": "West Basin",
+                "citations": [{"id": last, "quote": sources[last]}]}
+
+    monkeypatch.setattr(models, "answer_from_chain", incomplete)
+    result = investigate(store, question, valid="2025-08-20", recorded="2025-08-20", generate=True)
+    assert result["generation"]["status"] == "unsupported chain"
+
+    def complete(question, sources):
+        return {"status": "span-valid", "answer": "West Basin",
+                "citations": [{"id": key, "quote": text} for key, text in sources.items()]}
+
+    monkeypatch.setattr(models, "answer_from_chain", complete)
+    result = investigate(store, question, valid="2025-08-20", recorded="2025-08-20", generate=True)
+    assert result["generation"]["answer"] == "West Basin"

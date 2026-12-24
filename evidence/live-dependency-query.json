@@ -1,0 +1,56 @@
+{
+  "model": "qwen3:4b",
+  "fixture": "Meridian Systems",
+  "runs": {
+    "span-only smoke check": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "method": "graph",
+      "generation": {
+        "status": "span-valid",
+        "answer": "North Quay",
+        "citations": [
+          {
+            "id": "0f04755997be5ecb20fef33f",
+            "quote": "Signal Relay [Service] runs in North Quay [Region] from 2024-07-01."
+          }
+        ]
+      },
+      "generation_ms": 8518.538
+    },
+    "intermediate validation": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "method": "graph",
+      "generation": {
+        "answer": null,
+        "citations": [],
+        "status": "unsupported chain"
+      },
+      "generation_ms": 8189.301
+    },
+    "directed chain and exact source IDs": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "method": "graph",
+      "generation": {
+        "status": "span-valid",
+        "answer": "West Basin",
+        "citations": [
+          {
+            "id": "f47fe8896ca9c606155bea51",
+            "quote": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01."
+          },
+          {
+            "id": "adbda409531decf7e8574b37",
+            "quote": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01."
+          }
+        ]
+      },
+      "generation_ms": 8941.449
+    }
+  }
+}

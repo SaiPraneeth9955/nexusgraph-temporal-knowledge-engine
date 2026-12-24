@@ -72,6 +72,55 @@ def bounded(ranking: list[int], texts: list[str], k=8, char_budget=4000) -> list
     return result
 
 
+def dependency_region_chain(question: str, edges: list[dict], evidence: list[dict]) -> tuple[bool, tuple[dict, dict, str] | None]:
+    """Recognize a typed dependency-to-region question and verify its directed chain."""
+    match = re.search(r"\b(?:where|which region)\b.*\bthat\s+(.+?)\s+depends on\b", question, re.I)
+    if not match:
+        return False, None
+    anchor = normalize(match.group(1))
+    located = {(row["version_id"], row["start"]): row for row in evidence}
+    dependencies = [
+        row for row in edges if row["status"] == "active" and row["predicate"] == "DEPENDS_ON"
+        and anchor in {normalize(row["from_name"]), normalize(row["from_mention"])}
+    ]
+    candidates = [
+        (first, second) for first in dependencies for second in edges
+        if second["status"] == "active" and second["predicate"] == "RUNS_IN"
+        and first["to_id"] == second["from_id"]
+    ]
+    targets = {second["to_id"] for _, second in candidates}
+    candidates = [pair for pair in candidates
+                  if all((row["version_id"], row["start"]) in located for row in pair)]
+    if len(targets) != 1 or not candidates:
+        return True, None
+    first, second = min(candidates, key=lambda pair: (pair[0]["id"], pair[1]["id"]))
+    chain = [located[(row["version_id"], row["start"])] for row in (first, second)]
+    return True, (*chain, second["to_name"])
+
+
+def generate_answer(question: str, method: str, graph: dict, evidence: list[dict], conflict: bool) -> dict:
+    def abstain(status):
+        return {"answer": None, "citations": [], "status": status}
+
+    if conflict or graph["truncated"]:
+        return abstain("conflict" if conflict else "truncated")
+    requires_chain, chain = dependency_region_chain(question, graph["edges"], evidence) if (
+        method in ("graph", "graph-hybrid")
+    ) else (False, None)
+    if requires_chain and not chain:
+        return abstain("insufficient chain")
+    if not requires_chain:
+        return models.answer_question(question, {row["id"]: row["text"] for row in evidence})
+    first, second, expected = chain
+    chain_sources = {row["id"]: row["text"] for row in (first, second)}
+    answer = models.answer_from_chain(question, chain_sources)
+    if answer["status"] != "span-valid":
+        return answer
+    cited = {row["id"] for row in answer["citations"]}
+    if not chain_sources.keys() <= cited or normalize(answer["answer"]) != normalize(expected):
+        return abstain("unsupported chain")
+    return answer
+
 def investigate(
     store: Store, question: str, method: str = "graph", *, valid=None, recorded=None,
     k: int = 8, generate=False,
@@ -147,11 +196,6 @@ def investigate(
               "conflict": relevant_conflict, "truncated": graph["truncated"]}
     if generate:
         started = perf_counter()
-        result["generation"] = (
-            {"answer": None, "citations": [], "status": "conflict" if relevant_conflict else "truncated"}
-            if relevant_conflict or graph["truncated"] else models.answer_question(
-                question, {row["id"]: row["text"] for row in evidence}
-            )
-        )
+        result["generation"] = generate_answer(question, method, graph, evidence, relevant_conflict)
         result["generation_ms"] = round((perf_counter() - started) * 1000, 3)
     return result
