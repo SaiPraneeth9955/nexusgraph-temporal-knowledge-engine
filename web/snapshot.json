@@ -1,0 +1,1871 @@
+{
+  "mode": "saved evidence",
+  "name": "Meridian Systems",
+  "graph": {
+    "nodes": [
+      {
+        "id": "8b09edee14920cc7f456245f",
+        "name": "Atlas",
+        "kind": "Service"
+      },
+      {
+        "id": "575f4cec8954f9a1b3ac2b7f",
+        "name": "Atlas Platform",
+        "kind": "Team"
+      },
+      {
+        "id": "b1ba777190fe7b79a07230f5",
+        "name": "Beacon Gateway",
+        "kind": "Service"
+      },
+      {
+        "id": "7beae04426ffc9ce8bd9f80e",
+        "name": "Beacon Runbook",
+        "kind": "Document"
+      },
+      {
+        "id": "7d5788c590ee878f8cd2a961",
+        "name": "Continuity Plan",
+        "kind": "Document"
+      },
+      {
+        "id": "a4818727fed23086826dff22",
+        "name": "Data Operations",
+        "kind": "Team"
+      },
+      {
+        "id": "fab887c88487f714efff3076",
+        "name": "Edge Reliability",
+        "kind": "Team"
+      },
+      {
+        "id": "5126cbc75c52574dbc990941",
+        "name": "Harbor",
+        "kind": "Team"
+      },
+      {
+        "id": "34f5d957794958255cc25722",
+        "name": "Harbor Store",
+        "kind": "Service"
+      },
+      {
+        "id": "19668aa2b484761a71a6052a",
+        "name": "Inez Rao",
+        "kind": "Person"
+      },
+      {
+        "id": "2cfd7c23e5af3f0bf603e3c1",
+        "name": "Jo Vale",
+        "kind": "Person"
+      },
+      {
+        "id": "90aed2663df9c8774bea587d",
+        "name": "Mira Chen",
+        "kind": "Person"
+      },
+      {
+        "id": "4524771aa13553c21a638491",
+        "name": "North Quay",
+        "kind": "Region"
+      },
+      {
+        "id": "be7af6ded4f17db7c658e513",
+        "name": "Owen Park",
+        "kind": "Person"
+      },
+      {
+        "id": "1efa0950fc569e541367ad9e",
+        "name": "Quay Cache",
+        "kind": "Service"
+      },
+      {
+        "id": "57e5c015b8e6ccd8aaa3671a",
+        "name": "Relay Runbook",
+        "kind": "Document"
+      },
+      {
+        "id": "910e0e565432fcc5e3d82fca",
+        "name": "Risk Engineering",
+        "kind": "Team"
+      },
+      {
+        "id": "ad9b7bb7f37b0ec6c4295354",
+        "name": "Sentinel Monitor",
+        "kind": "Service"
+      },
+      {
+        "id": "d288e77d612d93a2247f198a",
+        "name": "Shadow Relay",
+        "kind": "Service"
+      },
+      {
+        "id": "f625ee2a307f041521ad1c27",
+        "name": "Signal Relay",
+        "kind": "Service"
+      },
+      {
+        "id": "ef4e9aa34d358a14d6cbebc7",
+        "name": "West Basin",
+        "kind": "Region"
+      }
+    ],
+    "edges": [
+      {
+        "id": "8b42840774d745282dea2d5b",
+        "version_id": "69f583d38ac6acb018e6841b",
+        "subject": "b439441a5d7676cb7fec9e99",
+        "object": "61ee17f458fb25ccb5245dcb",
+        "predicate": "RETRACTS_OWNERSHIP",
+        "start": 131,
+        "end": 218,
+        "valid_from": "2025-07-01",
+        "valid_to": null,
+        "from_id": "910e0e565432fcc5e3d82fca",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Risk Engineering",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Risk Engineering",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "August ownership correction",
+        "source": "Service Review",
+        "recorded_on": "2025-08-02",
+        "document_id": "correction",
+        "text": "Risk Engineering [Team] retracts ownership of Beacon Gateway [Service] from 2025-07-01.",
+        "status": "active"
+      },
+      {
+        "id": "045053e3688d7735d0f51352",
+        "version_id": "eb6d5079d23450a064a7c2ab",
+        "subject": "01214b1b2c3f7619788d16cc",
+        "object": "68cec040c55456f724e0b09f",
+        "predicate": "OWNS",
+        "start": 111,
+        "end": 181,
+        "valid_from": "2025-07-01",
+        "valid_to": null,
+        "from_id": "910e0e565432fcc5e3d82fca",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Risk Engineering",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Risk Engineering",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "July ownership handover",
+        "source": "Service Review",
+        "recorded_on": "2025-07-10",
+        "document_id": "triage",
+        "text": "Risk Engineering [Team] owns Beacon Gateway [Service] from 2025-07-01.",
+        "status": "retracted"
+      },
+      {
+        "id": "d05fbf99f2ee6efcf7d4ad06",
+        "version_id": "0870c61a8c007869d34139ca",
+        "subject": "4ec5cc295dd32e8c1bdeb176",
+        "object": "45bfb00358413f26eb4003b6",
+        "predicate": "DEPENDS_ON",
+        "start": 102,
+        "end": 168,
+        "valid_from": "2024-09-01",
+        "valid_to": null,
+        "from_id": "8b09edee14920cc7f456245f",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Atlas",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas",
+        "to_name": "Harbor Store",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Relay operating map",
+        "source": "Release Engineering",
+        "recorded_on": "2025-07-06",
+        "document_id": "planned",
+        "text": "Atlas [Service] depends on Harbor Store [Service] from 2024-09-01.",
+        "status": "active"
+      },
+      {
+        "id": "e9d092bb63448be226a09dd1",
+        "version_id": "0870c61a8c007869d34139ca",
+        "subject": "fba45bca097fc1be233a4901",
+        "object": "7dc509cb09e23a0b44f78428",
+        "predicate": "RUNS_IN",
+        "start": 169,
+        "end": 229,
+        "valid_from": "2024-09-01",
+        "valid_to": null,
+        "from_id": "8b09edee14920cc7f456245f",
+        "to_id": "ef4e9aa34d358a14d6cbebc7",
+        "from_mention": "Atlas",
+        "to_mention": "West Basin",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas",
+        "to_name": "West Basin",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Relay operating map",
+        "source": "Release Engineering",
+        "recorded_on": "2025-07-06",
+        "document_id": "planned",
+        "text": "Atlas [Service] runs in West Basin [Region] from 2024-09-01.",
+        "status": "active"
+      },
+      {
+        "id": "adbda409531decf7e8574b37",
+        "version_id": "0870c61a8c007869d34139ca",
+        "subject": "fc45e45ac2bd27f3427544b4",
+        "object": "16148f2db5dcc87c063fc0cc",
+        "predicate": "RUNS_IN",
+        "start": 230,
+        "end": 297,
+        "valid_from": "2024-01-01",
+        "valid_to": null,
+        "from_id": "34f5d957794958255cc25722",
+        "to_id": "ef4e9aa34d358a14d6cbebc7",
+        "from_mention": "Harbor Store",
+        "to_mention": "West Basin",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Harbor Store",
+        "to_name": "West Basin",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Relay operating map",
+        "source": "Release Engineering",
+        "recorded_on": "2025-07-06",
+        "document_id": "planned",
+        "text": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01.",
+        "status": "active"
+      },
+      {
+        "id": "03408bff5c00b7edbca915a4",
+        "version_id": "0870c61a8c007869d34139ca",
+        "subject": "d5ac2a48277bc62f3f4b4cc2",
+        "object": "0292b1188d151796c7705aeb",
+        "predicate": "DEPENDS_ON",
+        "start": 298,
+        "end": 375,
+        "valid_from": "2025-02-01",
+        "valid_to": null,
+        "from_id": "ad9b7bb7f37b0ec6c4295354",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Sentinel Monitor",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Sentinel Monitor",
+        "to_name": "Harbor Store",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Relay operating map",
+        "source": "Release Engineering",
+        "recorded_on": "2025-07-06",
+        "document_id": "planned",
+        "text": "Sentinel Monitor [Service] depends on Harbor Store [Service] from 2025-02-01.",
+        "status": "active"
+      },
+      {
+        "id": "873bb332ad59e05a600363c7",
+        "version_id": "0870c61a8c007869d34139ca",
+        "subject": "0d523aefb779d13813056ed4",
+        "object": "6a9ee5e0ecf57c66fa7e2463",
+        "predicate": "RUNS_IN",
+        "start": 376,
+        "end": 447,
+        "valid_from": "2025-02-01",
+        "valid_to": null,
+        "from_id": "ad9b7bb7f37b0ec6c4295354",
+        "to_id": "4524771aa13553c21a638491",
+        "from_mention": "Sentinel Monitor",
+        "to_mention": "North Quay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Sentinel Monitor",
+        "to_name": "North Quay",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Relay operating map",
+        "source": "Release Engineering",
+        "recorded_on": "2025-07-06",
+        "document_id": "planned",
+        "text": "Sentinel Monitor [Service] runs in North Quay [Region] from 2025-02-01.",
+        "status": "active"
+      },
+      {
+        "id": "d1ef507c67805a91082055fe",
+        "version_id": "108dcf6110de407b8e35e90d",
+        "subject": "a06a485386442bc35caf9f93",
+        "object": "2c0ab7a83f15caa39cbb19b8",
+        "predicate": "OWNS",
+        "start": 141,
+        "end": 226,
+        "valid_from": "2023-03-01",
+        "valid_to": "2025-04-01",
+        "from_id": "575f4cec8954f9a1b3ac2b7f",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Atlas Platform",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas Platform",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2025-06-12",
+        "document_id": "ownership",
+        "text": "Atlas Platform [Team] owns Beacon Gateway [Service] from 2023-03-01 until 2025-04-01.",
+        "status": "outside interval"
+      },
+      {
+        "id": "682bc0c209e79200a45812b0",
+        "version_id": "108dcf6110de407b8e35e90d",
+        "subject": "96a5263a2113c924a81d877c",
+        "object": "3b3e008b313e0577069fa40c",
+        "predicate": "OWNS",
+        "start": 227,
+        "end": 297,
+        "valid_from": "2025-04-01",
+        "valid_to": null,
+        "from_id": "fab887c88487f714efff3076",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Edge Reliability",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Edge Reliability",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2025-06-12",
+        "document_id": "ownership",
+        "text": "Edge Reliability [Team] owns Beacon Gateway [Service] from 2025-04-01.",
+        "status": "active"
+      },
+      {
+        "id": "b8d29afca4462e730988232b",
+        "version_id": "108dcf6110de407b8e35e90d",
+        "subject": "0ac731f7548a30d9a5c36b67",
+        "object": "0cb41a9e05808a65f068759b",
+        "predicate": "OWNS",
+        "start": 298,
+        "end": 364,
+        "valid_from": "2023-03-01",
+        "valid_to": null,
+        "from_id": "575f4cec8954f9a1b3ac2b7f",
+        "to_id": "f625ee2a307f041521ad1c27",
+        "from_mention": "Atlas Platform",
+        "to_mention": "Signal Relay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas Platform",
+        "to_name": "Signal Relay",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2025-06-12",
+        "document_id": "ownership",
+        "text": "Atlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.",
+        "status": "active"
+      },
+      {
+        "id": "b1df98e7f5c21d95585732c7",
+        "version_id": "108dcf6110de407b8e35e90d",
+        "subject": "c0930c6458e92d406b9bf4b9",
+        "object": "2119383c8bae38dfdd481948",
+        "predicate": "OWNS",
+        "start": 365,
+        "end": 437,
+        "valid_from": "2023-06-01",
+        "valid_to": null,
+        "from_id": "910e0e565432fcc5e3d82fca",
+        "to_id": "ad9b7bb7f37b0ec6c4295354",
+        "from_mention": "Risk Engineering",
+        "to_mention": "Sentinel Monitor",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Risk Engineering",
+        "to_name": "Sentinel Monitor",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2025-06-12",
+        "document_id": "ownership",
+        "text": "Risk Engineering [Team] owns Sentinel Monitor [Service] from 2023-06-01.",
+        "status": "active"
+      },
+      {
+        "id": "9f537a9c4f7bb62d10d9ae2b",
+        "version_id": "108dcf6110de407b8e35e90d",
+        "subject": "7ac747614df70b49a8f6b73b",
+        "object": "c76815832d4d1da6c713804d",
+        "predicate": "OWNS",
+        "start": 438,
+        "end": 505,
+        "valid_from": "2024-01-01",
+        "valid_to": null,
+        "from_id": "a4818727fed23086826dff22",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Data Operations",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Data Operations",
+        "to_name": "Harbor Store",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2025-06-12",
+        "document_id": "ownership",
+        "text": "Data Operations [Team] owns Harbor Store [Service] from 2024-01-01.",
+        "status": "active"
+      },
+      {
+        "id": "0320202328d03aef37f74e86",
+        "version_id": "ab147bbada8348187c07d1f5",
+        "subject": "ffb0a18d124c8d5a5ebca00e",
+        "object": "3e64b61db17e82af0d008799",
+        "predicate": "DEPENDS_ON",
+        "start": 145,
+        "end": 216,
+        "valid_from": "2025-05-01",
+        "valid_to": null,
+        "from_id": "34f5d957794958255cc25722",
+        "to_id": "1efa0950fc569e541367ad9e",
+        "from_mention": "Harbor Store",
+        "to_mention": "Quay Cache",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Harbor Store",
+        "to_name": "Quay Cache",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Regional continuity plan",
+        "source": "Risk Engineering",
+        "recorded_on": "2025-05-18",
+        "document_id": "continuity",
+        "text": "Harbor Store [Service] depends on Quay Cache [Service] from 2025-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "f1a70c7565abf1bb0d8e7764",
+        "version_id": "ab147bbada8348187c07d1f5",
+        "subject": "cd740ee0607b0039093c2d52",
+        "object": "efde5ffc6c052bf863ec4aa9",
+        "predicate": "RUNS_IN",
+        "start": 217,
+        "end": 282,
+        "valid_from": "2025-05-01",
+        "valid_to": null,
+        "from_id": "1efa0950fc569e541367ad9e",
+        "to_id": "ef4e9aa34d358a14d6cbebc7",
+        "from_mention": "Quay Cache",
+        "to_mention": "West Basin",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Quay Cache",
+        "to_name": "West Basin",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Regional continuity plan",
+        "source": "Risk Engineering",
+        "recorded_on": "2025-05-18",
+        "document_id": "continuity",
+        "text": "Quay Cache [Service] runs in West Basin [Region] from 2025-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "16c274b9d1a0f7e60283af5c",
+        "version_id": "ab147bbada8348187c07d1f5",
+        "subject": "af0717c9c86fdc7af6ad3da7",
+        "object": "4426728af0b389c56336ba4d",
+        "predicate": "SUPPORTS",
+        "start": 283,
+        "end": 343,
+        "valid_from": "2025-05-01",
+        "valid_to": null,
+        "from_id": "5126cbc75c52574dbc990941",
+        "to_id": "1efa0950fc569e541367ad9e",
+        "from_mention": "Harbor",
+        "to_mention": "Quay Cache",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Harbor",
+        "to_name": "Quay Cache",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Regional continuity plan",
+        "source": "Risk Engineering",
+        "recorded_on": "2025-05-18",
+        "document_id": "continuity",
+        "text": "Harbor [Team] supports Quay Cache [Service] from 2025-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "fca588ed5521f036dcb632a2",
+        "version_id": "ab147bbada8348187c07d1f5",
+        "subject": "5c4ef284483532d65b1b8f25",
+        "object": "937e5d3e7d9b9c62e6b17d03",
+        "predicate": "DOCUMENTS",
+        "start": 344,
+        "end": 420,
+        "valid_from": "2025-05-01",
+        "valid_to": null,
+        "from_id": "7d5788c590ee878f8cd2a961",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Continuity Plan",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Continuity Plan",
+        "to_name": "Harbor Store",
+        "from_kind": "Document",
+        "to_kind": "Service",
+        "title": "Regional continuity plan",
+        "source": "Risk Engineering",
+        "recorded_on": "2025-05-18",
+        "document_id": "continuity",
+        "text": "Continuity Plan [Document] documents Harbor Store [Service] from 2025-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "ed54b0c81ba35ae0736581bc",
+        "version_id": "f6fafe1d634b61fa1a256e08",
+        "subject": "8cef9826f1ccfba25e393d36",
+        "object": "672bbea188f5aa868d8e9a1c",
+        "predicate": "DOCUMENTS",
+        "start": 136,
+        "end": 210,
+        "valid_from": "2025-01-01",
+        "valid_to": null,
+        "from_id": "57e5c015b8e6ccd8aaa3671a",
+        "to_id": "f625ee2a307f041521ad1c27",
+        "from_mention": "Relay Runbook",
+        "to_mention": "Signal Relay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Relay Runbook",
+        "to_name": "Signal Relay",
+        "from_kind": "Document",
+        "to_kind": "Service",
+        "title": "Operations field guide",
+        "source": "Site Reliability",
+        "recorded_on": "2025-05-04",
+        "document_id": "operations",
+        "text": "Relay Runbook [Document] documents Signal Relay [Service] from 2025-01-01.",
+        "status": "active"
+      },
+      {
+        "id": "d4c013f50c93f651dfd94181",
+        "version_id": "f6fafe1d634b61fa1a256e08",
+        "subject": "6b2994bb36099026b599538c",
+        "object": "acdee5e8d40f3e5afb5490fb",
+        "predicate": "DOCUMENTS",
+        "start": 211,
+        "end": 288,
+        "valid_from": "2024-05-01",
+        "valid_to": null,
+        "from_id": "7beae04426ffc9ce8bd9f80e",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Beacon Runbook",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Beacon Runbook",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Document",
+        "to_kind": "Service",
+        "title": "Operations field guide",
+        "source": "Site Reliability",
+        "recorded_on": "2025-05-04",
+        "document_id": "operations",
+        "text": "Beacon Runbook [Document] documents Beacon Gateway [Service] from 2024-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "6a4094475fbc95a1fcf34b75",
+        "version_id": "f6fafe1d634b61fa1a256e08",
+        "subject": "b7ad10cbc80e3ac2af532f57",
+        "object": "94f493cfadb2a57c440b52f0",
+        "predicate": "DEPENDS_ON",
+        "start": 289,
+        "end": 348,
+        "valid_from": null,
+        "valid_to": null,
+        "from_id": "b1ba777190fe7b79a07230f5",
+        "to_id": "d288e77d612d93a2247f198a",
+        "from_mention": "Beacon Gateway",
+        "to_mention": "Shadow Relay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Beacon Gateway",
+        "to_name": "Shadow Relay",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Operations field guide",
+        "source": "Site Reliability",
+        "recorded_on": "2025-05-04",
+        "document_id": "operations",
+        "text": "Beacon Gateway [Service] depends on Shadow Relay [Service].",
+        "status": "undated"
+      },
+      {
+        "id": "e9959df9814e1cbf2132a7c7",
+        "version_id": "f6fafe1d634b61fa1a256e08",
+        "subject": "2d2c7e5cb397369ca5e0afd4",
+        "object": "c6edd3c45139651d689bc3ef",
+        "predicate": "SUPPORTS",
+        "start": 349,
+        "end": 421,
+        "valid_from": "2025-04-01",
+        "valid_to": null,
+        "from_id": "fab887c88487f714efff3076",
+        "to_id": "f625ee2a307f041521ad1c27",
+        "from_mention": "Edge Reliability",
+        "to_mention": "Signal Relay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Edge Reliability",
+        "to_name": "Signal Relay",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Operations field guide",
+        "source": "Site Reliability",
+        "recorded_on": "2025-05-04",
+        "document_id": "operations",
+        "text": "Edge Reliability [Team] supports Signal Relay [Service] from 2025-04-01.",
+        "status": "active"
+      },
+      {
+        "id": "51fa6c9a2973a9b7da291a50",
+        "version_id": "f6fafe1d634b61fa1a256e08",
+        "subject": "2f1e4b8d329bf2bb4e8507bd",
+        "object": "6eab9be8143eb5457a296dd9",
+        "predicate": "SUPPORTS",
+        "start": 422,
+        "end": 492,
+        "valid_from": "2024-01-01",
+        "valid_to": null,
+        "from_id": "575f4cec8954f9a1b3ac2b7f",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Atlas Platform",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas Platform",
+        "to_name": "Harbor Store",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Operations field guide",
+        "source": "Site Reliability",
+        "recorded_on": "2025-05-04",
+        "document_id": "operations",
+        "text": "Atlas Platform [Team] supports Harbor Store [Service] from 2024-01-01.",
+        "status": "active"
+      },
+      {
+        "id": "f83a902ec4dd048b06b86f2c",
+        "version_id": "c18afe4c0febb5434315d5b1",
+        "subject": "9c2ca4b413a8fe1d5074bb58",
+        "object": "1d6179cb5e983195de21d072",
+        "predicate": "LEADS",
+        "start": 115,
+        "end": 180,
+        "valid_from": "2025-04-01",
+        "valid_to": null,
+        "from_id": "90aed2663df9c8774bea587d",
+        "to_id": "fab887c88487f714efff3076",
+        "from_mention": "Mira Chen",
+        "to_mention": "Edge Reliability",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Mira Chen",
+        "to_name": "Edge Reliability",
+        "from_kind": "Person",
+        "to_kind": "Team",
+        "title": "On-call roster",
+        "source": "People Operations",
+        "recorded_on": "2025-04-15",
+        "document_id": "leadership",
+        "text": "Mira Chen [Person] leads Edge Reliability [Team] from 2025-04-01.",
+        "status": "active"
+      },
+      {
+        "id": "8efd22460c88f60e994b58bf",
+        "version_id": "c18afe4c0febb5434315d5b1",
+        "subject": "bdfecc7e1cc10001c64d4da9",
+        "object": "fd0a19f448c5c6f54a4a51e5",
+        "predicate": "LEADS",
+        "start": 181,
+        "end": 244,
+        "valid_from": "2023-03-01",
+        "valid_to": null,
+        "from_id": "be7af6ded4f17db7c658e513",
+        "to_id": "575f4cec8954f9a1b3ac2b7f",
+        "from_mention": "Owen Park",
+        "to_mention": "Atlas Platform",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Owen Park",
+        "to_name": "Atlas Platform",
+        "from_kind": "Person",
+        "to_kind": "Team",
+        "title": "On-call roster",
+        "source": "People Operations",
+        "recorded_on": "2025-04-15",
+        "document_id": "leadership",
+        "text": "Owen Park [Person] leads Atlas Platform [Team] from 2023-03-01.",
+        "status": "active"
+      },
+      {
+        "id": "e7ba7ef49afd417f1660d537",
+        "version_id": "c18afe4c0febb5434315d5b1",
+        "subject": "932c0c21725cf2800354417b",
+        "object": "72a38dbe73fd49334c07542c",
+        "predicate": "LEADS",
+        "start": 245,
+        "end": 308,
+        "valid_from": "2024-01-01",
+        "valid_to": null,
+        "from_id": "19668aa2b484761a71a6052a",
+        "to_id": "a4818727fed23086826dff22",
+        "from_mention": "Inez Rao",
+        "to_mention": "Data Operations",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Inez Rao",
+        "to_name": "Data Operations",
+        "from_kind": "Person",
+        "to_kind": "Team",
+        "title": "On-call roster",
+        "source": "People Operations",
+        "recorded_on": "2025-04-15",
+        "document_id": "leadership",
+        "text": "Inez Rao [Person] leads Data Operations [Team] from 2024-01-01.",
+        "status": "active"
+      },
+      {
+        "id": "71910a4bc8584d0e9fa1c894",
+        "version_id": "c18afe4c0febb5434315d5b1",
+        "subject": "a1f52272f053946368a67673",
+        "object": "e58632dfce3fe7c16f3b5024",
+        "predicate": "LEADS",
+        "start": 309,
+        "end": 372,
+        "valid_from": "2024-04-01",
+        "valid_to": null,
+        "from_id": "2cfd7c23e5af3f0bf603e3c1",
+        "to_id": "910e0e565432fcc5e3d82fca",
+        "from_mention": "Jo Vale",
+        "to_mention": "Risk Engineering",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Jo Vale",
+        "to_name": "Risk Engineering",
+        "from_kind": "Person",
+        "to_kind": "Team",
+        "title": "On-call roster",
+        "source": "People Operations",
+        "recorded_on": "2025-04-15",
+        "document_id": "leadership",
+        "text": "Jo Vale [Person] leads Risk Engineering [Team] from 2024-04-01.",
+        "status": "active"
+      },
+      {
+        "id": "958de56878e211d674ee0a41",
+        "version_id": "7b8ad94af7c62996cc9002f9",
+        "subject": "d6d6aab18396e7b91f1e2e5f",
+        "object": "fd7996492f243ef997633fc8",
+        "predicate": "DEPENDS_ON",
+        "start": 114,
+        "end": 178,
+        "valid_from": "2024-05-01",
+        "valid_to": null,
+        "from_id": "b1ba777190fe7b79a07230f5",
+        "to_id": "f625ee2a307f041521ad1c27",
+        "from_mention": "BGW",
+        "to_mention": "Signal Relay",
+        "from_resolution": "typed alias",
+        "to_resolution": "normalized exact",
+        "from_name": "Beacon Gateway",
+        "to_name": "Signal Relay",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Beacon routing specification",
+        "source": "Network Engineering",
+        "recorded_on": "2025-02-20",
+        "document_id": "routing",
+        "text": "BGW [Service] depends on Signal Relay [Service] from 2024-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "d4c16fa2a4b958cefd8857d0",
+        "version_id": "7b8ad94af7c62996cc9002f9",
+        "subject": "1edf1a061bc8505842f02c7f",
+        "object": "3e9e8a8ac235557f57e633ba",
+        "predicate": "DEPENDS_ON",
+        "start": 179,
+        "end": 258,
+        "valid_from": "2024-05-01",
+        "valid_to": null,
+        "from_id": "b1ba777190fe7b79a07230f5",
+        "to_id": "ad9b7bb7f37b0ec6c4295354",
+        "from_mention": "Beacon Gateway",
+        "to_mention": "Sentinel Monitor",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Beacon Gateway",
+        "to_name": "Sentinel Monitor",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Beacon routing specification",
+        "source": "Network Engineering",
+        "recorded_on": "2025-02-20",
+        "document_id": "routing",
+        "text": "Beacon Gateway [Service] depends on Sentinel Monitor [Service] from 2024-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "f11112c4176739a15e682e3d",
+        "version_id": "7b8ad94af7c62996cc9002f9",
+        "subject": "01e359e69b87644cea740e6d",
+        "object": "c175c56de65eee2835d5c2d4",
+        "predicate": "RUNS_IN",
+        "start": 259,
+        "end": 328,
+        "valid_from": "2024-05-01",
+        "valid_to": null,
+        "from_id": "b1ba777190fe7b79a07230f5",
+        "to_id": "4524771aa13553c21a638491",
+        "from_mention": "Beacon Gateway",
+        "to_mention": "North Quay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Beacon Gateway",
+        "to_name": "North Quay",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Beacon routing specification",
+        "source": "Network Engineering",
+        "recorded_on": "2025-02-20",
+        "document_id": "routing",
+        "text": "Beacon Gateway [Service] runs in North Quay [Region] from 2024-05-01.",
+        "status": "active"
+      },
+      {
+        "id": "f47fe8896ca9c606155bea51",
+        "version_id": "7b8ad94af7c62996cc9002f9",
+        "subject": "feaf3dc6b1c3c9d517262acc",
+        "object": "899fba83cadc8dbafdb88ee7",
+        "predicate": "DEPENDS_ON",
+        "start": 329,
+        "end": 402,
+        "valid_from": "2024-07-01",
+        "valid_to": null,
+        "from_id": "f625ee2a307f041521ad1c27",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Signal Relay",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Signal Relay",
+        "to_name": "Harbor Store",
+        "from_kind": "Service",
+        "to_kind": "Service",
+        "title": "Beacon routing specification",
+        "source": "Network Engineering",
+        "recorded_on": "2025-02-20",
+        "document_id": "routing",
+        "text": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01.",
+        "status": "active"
+      },
+      {
+        "id": "0f04755997be5ecb20fef33f",
+        "version_id": "7b8ad94af7c62996cc9002f9",
+        "subject": "2f948ad22bc4e2d6b372bf88",
+        "object": "76e2a4777936a790456019f7",
+        "predicate": "RUNS_IN",
+        "start": 403,
+        "end": 470,
+        "valid_from": "2024-07-01",
+        "valid_to": null,
+        "from_id": "f625ee2a307f041521ad1c27",
+        "to_id": "4524771aa13553c21a638491",
+        "from_mention": "Signal Relay",
+        "to_mention": "North Quay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Signal Relay",
+        "to_name": "North Quay",
+        "from_kind": "Service",
+        "to_kind": "Region",
+        "title": "Beacon routing specification",
+        "source": "Network Engineering",
+        "recorded_on": "2025-02-20",
+        "document_id": "routing",
+        "text": "Signal Relay [Service] runs in North Quay [Region] from 2024-07-01.",
+        "status": "active"
+      },
+      {
+        "id": "f4dcaeae7136066daa3bc395",
+        "version_id": "5950a7e1b0798329f924a7a1",
+        "subject": "06c2eff706596c70069ffb16",
+        "object": "c67550b7bb42bb751feaed44",
+        "predicate": "OWNS",
+        "start": 108,
+        "end": 176,
+        "valid_from": "2023-03-01",
+        "valid_to": null,
+        "from_id": "575f4cec8954f9a1b3ac2b7f",
+        "to_id": "b1ba777190fe7b79a07230f5",
+        "from_mention": "Atlas Platform",
+        "to_mention": "Beacon Gateway",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas Platform",
+        "to_name": "Beacon Gateway",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2024-01-08",
+        "document_id": "ownership",
+        "text": "Atlas Platform [Team] owns Beacon Gateway [Service] from 2023-03-01.",
+        "status": "superseded"
+      },
+      {
+        "id": "c0e60cf1c10bc6a3bd25b305",
+        "version_id": "5950a7e1b0798329f924a7a1",
+        "subject": "2cae9387d7b425d219401a9c",
+        "object": "86134bd799e21b4e8afcd303",
+        "predicate": "OWNS",
+        "start": 177,
+        "end": 243,
+        "valid_from": "2023-03-01",
+        "valid_to": null,
+        "from_id": "575f4cec8954f9a1b3ac2b7f",
+        "to_id": "f625ee2a307f041521ad1c27",
+        "from_mention": "Atlas Platform",
+        "to_mention": "Signal Relay",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Atlas Platform",
+        "to_name": "Signal Relay",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2024-01-08",
+        "document_id": "ownership",
+        "text": "Atlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.",
+        "status": "superseded"
+      },
+      {
+        "id": "6acfdca77024d4dd3ebe21b6",
+        "version_id": "5950a7e1b0798329f924a7a1",
+        "subject": "d480cf9e5cc9ccd63c4407bf",
+        "object": "6f5c8b26ef86088e66647b4f",
+        "predicate": "OWNS",
+        "start": 244,
+        "end": 316,
+        "valid_from": "2023-06-01",
+        "valid_to": null,
+        "from_id": "910e0e565432fcc5e3d82fca",
+        "to_id": "ad9b7bb7f37b0ec6c4295354",
+        "from_mention": "Risk Engineering",
+        "to_mention": "Sentinel Monitor",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Risk Engineering",
+        "to_name": "Sentinel Monitor",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2024-01-08",
+        "document_id": "ownership",
+        "text": "Risk Engineering [Team] owns Sentinel Monitor [Service] from 2023-06-01.",
+        "status": "superseded"
+      },
+      {
+        "id": "ff193e848194528d23275344",
+        "version_id": "5950a7e1b0798329f924a7a1",
+        "subject": "a2711078f969054911989ac1",
+        "object": "3755ef0b4103c29b6ba28ffe",
+        "predicate": "OWNS",
+        "start": 317,
+        "end": 384,
+        "valid_from": "2024-01-01",
+        "valid_to": null,
+        "from_id": "a4818727fed23086826dff22",
+        "to_id": "34f5d957794958255cc25722",
+        "from_mention": "Data Operations",
+        "to_mention": "Harbor Store",
+        "from_resolution": "normalized exact",
+        "to_resolution": "normalized exact",
+        "from_name": "Data Operations",
+        "to_name": "Harbor Store",
+        "from_kind": "Team",
+        "to_kind": "Service",
+        "title": "Platform ownership ledger",
+        "source": "Architecture Council",
+        "recorded_on": "2024-01-08",
+        "document_id": "ownership",
+        "text": "Data Operations [Team] owns Harbor Store [Service] from 2024-01-01.",
+        "status": "superseded"
+      }
+    ],
+    "valid": "2025-08-20",
+    "recorded": "2025-08-20",
+    "truncated": false
+  },
+  "documents": [
+    {
+      "id": "ab147bbada8348187c07d1f5",
+      "document_id": "continuity",
+      "title": "Regional continuity plan",
+      "source": "Risk Engineering",
+      "recorded_on": "2025-05-18",
+      "acquired_at": "2026-12-24T08:43:53.436412+00:00",
+      "sha256": "efbb65ce1b54fff459d849fe6c9fedfecd18d057f20155d769bd74a47f7c1096",
+      "parse_status": "parsed",
+      "characters": 421
+    },
+    {
+      "id": "69f583d38ac6acb018e6841b",
+      "document_id": "correction",
+      "title": "August ownership correction",
+      "source": "Service Review",
+      "recorded_on": "2025-08-02",
+      "acquired_at": "2026-12-24T08:43:53.399398+00:00",
+      "sha256": "083c7737356e1df5e646600c2c03e45bafca1c8f284840d8c0cc93539fa8f4df",
+      "parse_status": "parsed",
+      "characters": 219
+    },
+    {
+      "id": "c18afe4c0febb5434315d5b1",
+      "document_id": "leadership",
+      "title": "On-call roster",
+      "source": "People Operations",
+      "recorded_on": "2025-04-15",
+      "acquired_at": "2026-12-24T08:43:53.362503+00:00",
+      "sha256": "18369cdab99ea78cc55d187b1ca42ef6871e8bff9c601474d56807555ec0d7a4",
+      "parse_status": "parsed",
+      "characters": 373
+    },
+    {
+      "id": "f6fafe1d634b61fa1a256e08",
+      "document_id": "operations",
+      "title": "Operations field guide",
+      "source": "Site Reliability",
+      "recorded_on": "2025-05-04",
+      "acquired_at": "2026-12-24T08:43:53.417761+00:00",
+      "sha256": "ed9cfae41d7976e6f24aba533048540840a4a32baf46b6746cf37a7b53d31b00",
+      "parse_status": "parsed",
+      "characters": 493
+    },
+    {
+      "id": "108dcf6110de407b8e35e90d",
+      "document_id": "ownership",
+      "title": "Platform ownership ledger",
+      "source": "Architecture Council",
+      "recorded_on": "2025-06-12",
+      "acquired_at": "2026-12-24T08:43:53.300643+00:00",
+      "sha256": "25f77413fd8ec78d628a711896618563505fc10a9cc714b993305563dbbfb71d",
+      "parse_status": "parsed",
+      "characters": 506
+    },
+    {
+      "id": "5950a7e1b0798329f924a7a1",
+      "document_id": "ownership",
+      "title": "Platform ownership ledger",
+      "source": "Architecture Council",
+      "recorded_on": "2024-01-08",
+      "acquired_at": "2026-12-24T08:43:53.283128+00:00",
+      "sha256": "a613cf643ff50e12a7db29e77092b16e7fd8908ea9d213cba3efa237fd5e7724",
+      "parse_status": "parsed",
+      "characters": 385
+    },
+    {
+      "id": "0870c61a8c007869d34139ca",
+      "document_id": "planned",
+      "title": "Relay operating map",
+      "source": "Release Engineering",
+      "recorded_on": "2025-07-06",
+      "acquired_at": "2026-12-24T08:43:53.342775+00:00",
+      "sha256": "a68a9f09c8a687e82188e46a1969ad8351c06f65d9957ca53249e6ca307c8bf8",
+      "parse_status": "parsed",
+      "characters": 448
+    },
+    {
+      "id": "7b8ad94af7c62996cc9002f9",
+      "document_id": "routing",
+      "title": "Beacon routing specification",
+      "source": "Network Engineering",
+      "recorded_on": "2025-02-20",
+      "acquired_at": "2026-12-24T08:43:53.322194+00:00",
+      "sha256": "42da704f12523b6af8e6ccf253717855d26d571ff2b31b2e03eedc7b0792de16",
+      "parse_status": "parsed",
+      "characters": 471
+    },
+    {
+      "id": "eb6d5079d23450a064a7c2ab",
+      "document_id": "triage",
+      "title": "July ownership handover",
+      "source": "Service Review",
+      "recorded_on": "2025-07-10",
+      "acquired_at": "2026-12-24T08:43:53.380057+00:00",
+      "sha256": "6f448f31432b9e38661b3062529758faa42323ff7ab73084e49ab40952e05c71",
+      "parse_status": "parsed",
+      "characters": 182
+    }
+  ],
+  "bodies": {
+    "ab147bbada8348187c07d1f5": "# Regional continuity plan\nFallback routing can use the West Basin cache. The continuity plan distinguishes the Harbor storage service and team.\nHarbor Store [Service] depends on Quay Cache [Service] from 2025-05-01.\nQuay Cache [Service] runs in West Basin [Region] from 2025-05-01.\nHarbor [Team] supports Quay Cache [Service] from 2025-05-01.\nContinuity Plan [Document] documents Harbor Store [Service] from 2025-05-01.\n",
+    "69f583d38ac6acb018e6841b": "# August ownership correction\nThe July handover was filed in error. This correction is retroactive to the original effective date.\nRisk Engineering [Team] retracts ownership of Beacon Gateway [Service] from 2025-07-01.\n",
+    "c18afe4c0febb5434315d5b1": "# On-call roster\nNamed contacts rotate within the approved stewardship teams. The roster holds no contact details.\nMira Chen [Person] leads Edge Reliability [Team] from 2025-04-01.\nOwen Park [Person] leads Atlas Platform [Team] from 2023-03-01.\nInez Rao [Person] leads Data Operations [Team] from 2024-01-01.\nJo Vale [Person] leads Risk Engineering [Team] from 2024-04-01.\n",
+    "f6fafe1d634b61fa1a256e08": "# Operations field guide\nThe guide describes procedures for relay incidents. The mirror service entry has no confirmed activation date.\nRelay Runbook [Document] documents Signal Relay [Service] from 2025-01-01.\nBeacon Runbook [Document] documents Beacon Gateway [Service] from 2024-05-01.\nBeacon Gateway [Service] depends on Shadow Relay [Service].\nEdge Reliability [Team] supports Signal Relay [Service] from 2025-04-01.\nAtlas Platform [Team] supports Harbor Store [Service] from 2024-01-01.\n",
+    "108dcf6110de407b8e35e90d": "# Platform ownership ledger · revised\nThe Beacon Gateway transfer took effect in April. This revision closes the prior stewardship interval.\nAtlas Platform [Team] owns Beacon Gateway [Service] from 2023-03-01 until 2025-04-01.\nEdge Reliability [Team] owns Beacon Gateway [Service] from 2025-04-01.\nAtlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.\nRisk Engineering [Team] owns Sentinel Monitor [Service] from 2023-06-01.\nData Operations [Team] owns Harbor Store [Service] from 2024-01-01.\n",
+    "5950a7e1b0798329f924a7a1": "# Platform ownership ledger\nThis registry tracks operational stewardship across the Meridian Systems fleet.\nAtlas Platform [Team] owns Beacon Gateway [Service] from 2023-03-01.\nAtlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.\nRisk Engineering [Team] owns Sentinel Monitor [Service] from 2023-06-01.\nData Operations [Team] owns Harbor Store [Service] from 2024-01-01.\n",
+    "0870c61a8c007869d34139ca": "# Relay operating map\nAtlas [Service] is the indexing service. Atlas Platform is the operations team.\nAtlas [Service] depends on Harbor Store [Service] from 2024-09-01.\nAtlas [Service] runs in West Basin [Region] from 2024-09-01.\nHarbor Store [Service] runs in West Basin [Region] from 2024-01-01.\nSentinel Monitor [Service] depends on Harbor Store [Service] from 2025-02-01.\nSentinel Monitor [Service] runs in North Quay [Region] from 2025-02-01.\n",
+    "7b8ad94af7c62996cc9002f9": "# Beacon routing specification\nBeacon Gateway routes incoming traffic to the relay. BGW is the on-call shorthand.\nBGW [Service] depends on Signal Relay [Service] from 2024-05-01.\nBeacon Gateway [Service] depends on Sentinel Monitor [Service] from 2024-05-01.\nBeacon Gateway [Service] runs in North Quay [Region] from 2024-05-01.\nSignal Relay [Service] depends on Harbor Store [Service] from 2024-07-01.\nSignal Relay [Service] runs in North Quay [Region] from 2024-07-01.\n",
+    "eb6d5079d23450a064a7c2ab": "# July ownership handover\nA draft handover lists a competing owner. The council has not approved the transfer.\nRisk Engineering [Team] owns Beacon Gateway [Service] from 2025-07-01.\n"
+  },
+  "evaluation": {
+    "mode": "fictional fixture verification",
+    "temporal": [
+      {
+        "id": "T01",
+        "question": "Who owns Beacon Gateway before the transfer?",
+        "valid": "2025-03-31",
+        "recorded": "2025-08-20",
+        "owner": "Atlas Platform",
+        "observed_owners": [
+          "Atlas Platform"
+        ],
+        "observed_state": "supported",
+        "passed": true
+      },
+      {
+        "id": "T02",
+        "question": "Who owns Beacon Gateway on the transfer date?",
+        "valid": "2025-04-01",
+        "recorded": "2025-08-20",
+        "owner": "Edge Reliability",
+        "observed_owners": [
+          "Edge Reliability"
+        ],
+        "observed_state": "supported",
+        "passed": true
+      },
+      {
+        "id": "T03",
+        "question": "Who was listed as owner before the delayed transfer record?",
+        "valid": "2025-05-03",
+        "recorded": "2025-05-03",
+        "owner": "Atlas Platform",
+        "observed_owners": [
+          "Atlas Platform"
+        ],
+        "observed_state": "supported",
+        "passed": true
+      },
+      {
+        "id": "T04",
+        "question": "Who owns Beacon Gateway during the disputed period?",
+        "valid": "2025-07-19",
+        "recorded": "2025-07-19",
+        "owner": null,
+        "status": "conflict",
+        "observed_owners": [],
+        "observed_state": "conflict",
+        "passed": true
+      },
+      {
+        "id": "T05",
+        "question": "Who owns Beacon Gateway in July after the correction was filed?",
+        "valid": "2025-07-19",
+        "recorded": "2025-08-20",
+        "owner": "Edge Reliability",
+        "observed_owners": [
+          "Edge Reliability"
+        ],
+        "observed_state": "supported",
+        "passed": true
+      },
+      {
+        "id": "T06",
+        "question": "Who owns Beacon Gateway before observation begins?",
+        "valid": "2022-04-01",
+        "recorded": "2025-08-20",
+        "owner": null,
+        "status": "missing",
+        "observed_owners": [],
+        "observed_state": "missing",
+        "passed": true
+      }
+    ],
+    "resolution": [
+      {
+        "first": "BGW",
+        "second": "Beacon Gateway",
+        "types": [
+          "Service",
+          "Service"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Beacon Edge",
+        "second": "BGW",
+        "types": [
+          "Service",
+          "Service"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Harbor",
+        "second": "Harbor Store",
+        "types": [
+          "Service",
+          "Service"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Atlas",
+        "second": "Atlas Platform",
+        "types": [
+          "Team",
+          "Team"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Edge SRE",
+        "second": "Edge Reliability",
+        "types": [
+          "Team",
+          "Team"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Risk Eng",
+        "second": "Risk Engineering",
+        "types": [
+          "Team",
+          "Team"
+        ],
+        "same": true,
+        "exact": false,
+        "typed_alias": true
+      },
+      {
+        "first": "Atlas",
+        "second": "Atlas",
+        "types": [
+          "Service",
+          "Team"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      },
+      {
+        "first": "Harbor",
+        "second": "Harbor",
+        "types": [
+          "Team",
+          "Service"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      },
+      {
+        "first": "Signal Relay",
+        "second": "Shadow Relay",
+        "types": [
+          "Service",
+          "Service"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      },
+      {
+        "first": "Relay",
+        "second": "Shadow Relay",
+        "types": [
+          "Service",
+          "Service"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      },
+      {
+        "first": "Beacon Gateway",
+        "second": "Beacon Runbook",
+        "types": [
+          "Service",
+          "Document"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      },
+      {
+        "first": "Edge Reliability",
+        "second": "Risk Engineering",
+        "types": [
+          "Team",
+          "Team"
+        ],
+        "same": false,
+        "exact": false,
+        "typed_alias": false
+      }
+    ],
+    "provenance_valid": true,
+    "sqlite_integrity": "ok",
+    "timing": {
+      "build_ms": 335.856,
+      "duplicate_ingest_ms": 32.887,
+      "store_bytes": 118784,
+      "sqlite_version": "3.53.1"
+    }
+  },
+  "question": "Where does the storage service that Signal Relay depends on run?",
+  "answer": "West Basin",
+  "chain": [
+    "f47fe8896ca9c606155bea51",
+    "adbda409531decf7e8574b37"
+  ],
+  "traces": {
+    "bm25": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "method": "bm25",
+      "evidence": [
+        {
+          "id": "958de56878e211d674ee0a41",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 114,
+          "end": 178,
+          "text": "BGW [Service] depends on Signal Relay [Service] from 2024-05-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 5.483567
+        },
+        {
+          "id": "f47fe8896ca9c606155bea51",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 329,
+          "end": 402,
+          "text": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 5.330606
+        },
+        {
+          "id": "ed54b0c81ba35ae0736581bc",
+          "version_id": "f6fafe1d634b61fa1a256e08",
+          "start": 136,
+          "end": 210,
+          "text": "Relay Runbook [Document] documents Signal Relay [Service] from 2025-01-01.",
+          "title": "Operations field guide",
+          "source": "Site Reliability",
+          "document_id": "operations",
+          "score": 3.801926
+        },
+        {
+          "id": "d05fbf99f2ee6efcf7d4ad06",
+          "version_id": "0870c61a8c007869d34139ca",
+          "start": 102,
+          "end": 168,
+          "text": "Atlas [Service] depends on Harbor Store [Service] from 2024-09-01.",
+          "title": "Relay operating map",
+          "source": "Release Engineering",
+          "document_id": "planned",
+          "score": 3.600401
+        },
+        {
+          "id": "03408bff5c00b7edbca915a4",
+          "version_id": "0870c61a8c007869d34139ca",
+          "start": 298,
+          "end": 375,
+          "text": "Sentinel Monitor [Service] depends on Harbor Store [Service] from 2025-02-01.",
+          "title": "Relay operating map",
+          "source": "Release Engineering",
+          "document_id": "planned",
+          "score": 3.502051
+        },
+        {
+          "id": "b8d29afca4462e730988232b",
+          "version_id": "108dcf6110de407b8e35e90d",
+          "start": 298,
+          "end": 364,
+          "text": "Atlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.",
+          "title": "Platform ownership ledger",
+          "source": "Architecture Council",
+          "document_id": "ownership",
+          "score": 3.40987
+        },
+        {
+          "id": "e9959df9814e1cbf2132a7c7",
+          "version_id": "f6fafe1d634b61fa1a256e08",
+          "start": 349,
+          "end": 421,
+          "text": "Edge Reliability [Team] supports Signal Relay [Service] from 2025-04-01.",
+          "title": "Operations field guide",
+          "source": "Site Reliability",
+          "document_id": "operations",
+          "score": 3.40987
+        },
+        {
+          "id": "0f04755997be5ecb20fef33f",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 403,
+          "end": 470,
+          "text": "Signal Relay [Service] runs in North Quay [Region] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 3.310985
+        }
+      ],
+      "paths": [
+        [
+          "958de56878e211d674ee0a41"
+        ],
+        [
+          "f47fe8896ca9c606155bea51"
+        ],
+        [
+          "ed54b0c81ba35ae0736581bc"
+        ],
+        [
+          "b8d29afca4462e730988232b"
+        ],
+        [
+          "0f04755997be5ecb20fef33f"
+        ],
+        [
+          "e9959df9814e1cbf2132a7c7"
+        ],
+        [
+          "f47fe8896ca9c606155bea51",
+          "03408bff5c00b7edbca915a4"
+        ],
+        [
+          "f47fe8896ca9c606155bea51",
+          "d05fbf99f2ee6efcf7d4ad06"
+        ]
+      ],
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "retrieval_ms": 13.154,
+      "conflict": false,
+      "truncated": false
+    },
+    "iterative": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "method": "iterative",
+      "evidence": [
+        {
+          "id": "958de56878e211d674ee0a41",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 114,
+          "end": 178,
+          "text": "BGW [Service] depends on Signal Relay [Service] from 2024-05-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 0.064516
+        },
+        {
+          "id": "f47fe8896ca9c606155bea51",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 329,
+          "end": 402,
+          "text": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 0.0625
+        },
+        {
+          "id": "d05fbf99f2ee6efcf7d4ad06",
+          "version_id": "0870c61a8c007869d34139ca",
+          "start": 102,
+          "end": 168,
+          "text": "Atlas [Service] depends on Harbor Store [Service] from 2024-09-01.",
+          "title": "Relay operating map",
+          "source": "Release Engineering",
+          "document_id": "planned",
+          "score": 0.058824
+        },
+        {
+          "id": "ed54b0c81ba35ae0736581bc",
+          "version_id": "f6fafe1d634b61fa1a256e08",
+          "start": 136,
+          "end": 210,
+          "text": "Relay Runbook [Document] documents Signal Relay [Service] from 2025-01-01.",
+          "title": "Operations field guide",
+          "source": "Site Reliability",
+          "document_id": "operations",
+          "score": 0.05733
+        },
+        {
+          "id": "03408bff5c00b7edbca915a4",
+          "version_id": "0870c61a8c007869d34139ca",
+          "start": 298,
+          "end": 375,
+          "text": "Sentinel Monitor [Service] depends on Harbor Store [Service] from 2025-02-01.",
+          "title": "Relay operating map",
+          "source": "Release Engineering",
+          "document_id": "planned",
+          "score": 0.054887
+        },
+        {
+          "id": "0f04755997be5ecb20fef33f",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 403,
+          "end": 470,
+          "text": "Signal Relay [Service] runs in North Quay [Region] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 0.054887
+        },
+        {
+          "id": "d4c16fa2a4b958cefd8857d0",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 179,
+          "end": 258,
+          "text": "Beacon Gateway [Service] depends on Sentinel Monitor [Service] from 2024-05-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 0.054693
+        },
+        {
+          "id": "b8d29afca4462e730988232b",
+          "version_id": "108dcf6110de407b8e35e90d",
+          "start": 298,
+          "end": 364,
+          "text": "Atlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.",
+          "title": "Platform ownership ledger",
+          "source": "Architecture Council",
+          "document_id": "ownership",
+          "score": 0.053419
+        }
+      ],
+      "paths": [
+        [
+          "958de56878e211d674ee0a41"
+        ],
+        [
+          "f47fe8896ca9c606155bea51"
+        ],
+        [
+          "ed54b0c81ba35ae0736581bc"
+        ],
+        [
+          "b8d29afca4462e730988232b"
+        ],
+        [
+          "0f04755997be5ecb20fef33f"
+        ],
+        [
+          "958de56878e211d674ee0a41",
+          "d4c16fa2a4b958cefd8857d0"
+        ],
+        [
+          "f47fe8896ca9c606155bea51",
+          "03408bff5c00b7edbca915a4"
+        ],
+        [
+          "f47fe8896ca9c606155bea51",
+          "d05fbf99f2ee6efcf7d4ad06"
+        ]
+      ],
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "retrieval_ms": 14.413,
+      "conflict": false,
+      "truncated": false
+    },
+    "graph": {
+      "question": "Where does the storage service that Signal Relay depends on run?",
+      "method": "graph",
+      "evidence": [
+        {
+          "id": "958de56878e211d674ee0a41",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 114,
+          "end": 178,
+          "text": "BGW [Service] depends on Signal Relay [Service] from 2024-05-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 3.448357
+        },
+        {
+          "id": "f47fe8896ca9c606155bea51",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 329,
+          "end": 402,
+          "text": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 3.433061
+        },
+        {
+          "id": "0f04755997be5ecb20fef33f",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 403,
+          "end": 470,
+          "text": "Signal Relay [Service] runs in North Quay [Region] from 2024-07-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 3.231099
+        },
+        {
+          "id": "adbda409531decf7e8574b37",
+          "version_id": "0870c61a8c007869d34139ca",
+          "start": 230,
+          "end": 297,
+          "text": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01.",
+          "title": "Relay operating map",
+          "source": "Release Engineering",
+          "document_id": "planned",
+          "score": 2.948243
+        },
+        {
+          "id": "f11112c4176739a15e682e3d",
+          "version_id": "7b8ad94af7c62996cc9002f9",
+          "start": 259,
+          "end": 328,
+          "text": "Beacon Gateway [Service] runs in North Quay [Region] from 2024-05-01.",
+          "title": "Beacon routing specification",
+          "source": "Network Engineering",
+          "document_id": "routing",
+          "score": 2.848482
+        },
+        {
+          "id": "ed54b0c81ba35ae0736581bc",
+          "version_id": "f6fafe1d634b61fa1a256e08",
+          "start": 136,
+          "end": 210,
+          "text": "Relay Runbook [Document] documents Signal Relay [Service] from 2025-01-01.",
+          "title": "Operations field guide",
+          "source": "Site Reliability",
+          "document_id": "operations",
+          "score": 2.380193
+        },
+        {
+          "id": "b8d29afca4462e730988232b",
+          "version_id": "108dcf6110de407b8e35e90d",
+          "start": 298,
+          "end": 364,
+          "text": "Atlas Platform [Team] owns Signal Relay [Service] from 2023-03-01.",
+          "title": "Platform ownership ledger",
+          "source": "Architecture Council",
+          "document_id": "ownership",
+          "score": 2.340987
+        },
+        {
+          "id": "e9959df9814e1cbf2132a7c7",
+          "version_id": "f6fafe1d634b61fa1a256e08",
+          "start": 349,
+          "end": 421,
+          "text": "Edge Reliability [Team] supports Signal Relay [Service] from 2025-04-01.",
+          "title": "Operations field guide",
+          "source": "Site Reliability",
+          "document_id": "operations",
+          "score": 2.340987
+        }
+      ],
+      "paths": [
+        [
+          "958de56878e211d674ee0a41"
+        ],
+        [
+          "f47fe8896ca9c606155bea51"
+        ],
+        [
+          "ed54b0c81ba35ae0736581bc"
+        ],
+        [
+          "b8d29afca4462e730988232b"
+        ],
+        [
+          "0f04755997be5ecb20fef33f"
+        ],
+        [
+          "e9959df9814e1cbf2132a7c7"
+        ],
+        [
+          "958de56878e211d674ee0a41",
+          "f11112c4176739a15e682e3d"
+        ],
+        [
+          "f47fe8896ca9c606155bea51",
+          "adbda409531decf7e8574b37"
+        ],
+        [
+          "0f04755997be5ecb20fef33f",
+          "f11112c4176739a15e682e3d"
+        ]
+      ],
+      "valid": "2025-08-20",
+      "recorded": "2025-08-20",
+      "retrieval_ms": 12.009,
+      "conflict": false,
+      "truncated": false
+    }
+  },
+  "benchmark": {
+    "n": 384,
+    "methods": {
+      "bm25": {
+        "precision": 0.2431640625,
+        "recall": 0.8078062996031746,
+        "f1": 0.3686210490897991,
+        "complete": 0.5755208333333334,
+        "mrr": 0.8423642113095238,
+        "sentences": 7.984375,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.5316455696202531,
+          "comparison": 0.7794117647058824
+        }
+      },
+      "dense": {
+        "precision": 0.255859375,
+        "recall": 0.8454303075396825,
+        "f1": 0.3870359675047175,
+        "complete": 0.6640625,
+        "mrr": 0.9078559027777777,
+        "sentences": 7.984375,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.5949367088607594,
+          "comparison": 0.9852941176470589
+        }
+      },
+      "hybrid": {
+        "precision": 0.2613932291666667,
+        "recall": 0.8656994047619048,
+        "f1": 0.39563578782328784,
+        "complete": 0.6979166666666666,
+        "mrr": 0.9126302083333333,
+        "sentences": 7.984375,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.6392405063291139,
+          "comparison": 0.9705882352941176
+        }
+      },
+      "iterative": {
+        "precision": 0.2509765625,
+        "recall": 0.8348710317460317,
+        "f1": 0.3805765415140415,
+        "complete": 0.640625,
+        "mrr": 0.8471850198412698,
+        "sentences": 7.984375,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.6139240506329114,
+          "comparison": 0.7647058823529411
+        }
+      },
+      "graph": {
+        "precision": 0.25983382936507937,
+        "recall": 0.7711433531746031,
+        "f1": 0.37806367532930035,
+        "complete": 0.59375,
+        "mrr": 0.7907335069444444,
+        "sentences": 7.526041666666667,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.5791139240506329,
+          "comparison": 0.6617647058823529
+        }
+      },
+      "graph-hybrid": {
+        "precision": 0.2535807291666667,
+        "recall": 0.8407428075396826,
+        "f1": 0.38393282065157064,
+        "complete": 0.703125,
+        "mrr": 0.8330326140873016,
+        "sentences": 7.984375,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.6550632911392406,
+          "comparison": 0.9264705882352942
+        }
+      },
+      "graph-no-rank": {
+        "precision": 0.20514632936507937,
+        "recall": 0.5931857638888889,
+        "f1": 0.2956022998991749,
+        "complete": 0.3880208333333333,
+        "mrr": 0.47747705853174605,
+        "sentences": 7.526041666666667,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.3037974683544304,
+          "comparison": 0.7794117647058824
+        }
+      }
+    },
+    "graph_hybrid_minus_iterative": {
+      "difference": 0.0625,
+      "source_groups": 384,
+      "bootstrap_draws": 2000,
+      "ci95": [
+        0.015625,
+        0.11197916666666667
+      ]
+    },
+    "median_stage_ms": {
+      "bm25_rank_ms": 1.2136500081396662,
+      "graph_build_rank_ms": 1.8988500014529563,
+      "iterative_extra_rank_ms": 0.6110000031185336,
+      "embedding_miss_ms": 531.9210000016028,
+      "dense_rank_ms": 6.342649998259731
+    }
+  }
+}

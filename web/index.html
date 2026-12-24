@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Investigate temporal knowledge graphs, inspect original evidence and compare multi-hop retrieval methods.">
+  <meta name="theme-color" content="#f6f7f3">
+  <title>NexusGraph · Knowledge Workbench</title>
+  <link rel="icon" href="./favicon.svg">
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#explorer"><span class="brand-mark" aria-hidden="true">✳</span><span>NexusGraph<small>Knowledge Workbench</small></span></a>
+      <div class="collection"><span class="collection-icon" aria-hidden="true">M</span><span>Meridian Systems<small>Fictional corpus</small></span></div>
+      <nav aria-label="Workspaces" id="navigation"></nav>
+      <div class="sidebar-footer"><span class="signal"></span><span id="mode">Saved evidence</span></div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workbench</span><span aria-hidden="true">/</span><strong id="crumb">Knowledge Explorer</strong></div>
+        <button id="runtime" class="button subtle" type="button" hidden>Use local runtime</button>
+        <button id="export" class="button subtle" type="button"><span aria-hidden="true">↓</span> Export evidence</button>
+      </header>
+      <div id="view" class="view" aria-busy="true"><p role="status">Loading graph evidence…</p></div>
+      <p id="announce" class="sr-only" aria-live="polite"></p>
+    </main>
+  </div>
+</body>
+</html>

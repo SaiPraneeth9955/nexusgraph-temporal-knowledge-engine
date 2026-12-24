@@ -1,0 +1,13 @@
+{
+  "graph_hybrid_minus_hybrid": {
+    "difference": 0.005208333333333333,
+    "ci95": [
+      -0.036458333333333336,
+      0.049479166666666664
+    ],
+    "label": "exploratory paired source-keyed comparison"
+  },
+  "embedding_cache_misses": 15766,
+  "embedding_miss_elapsed_ms": 210443.98779985204,
+  "embedding_miss_sentences_per_second": 74.9177972002443
+}

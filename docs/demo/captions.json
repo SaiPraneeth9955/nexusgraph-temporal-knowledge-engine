@@ -1,0 +1,58 @@
+[
+  {
+    "text": "Select Beacon Gateway to review the relationships recorded by independent source documents.",
+    "startMs": 0,
+    "endMs": 10000,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "Follow Signal Relay to Harbor Store, then to its operating region, West Basin.",
+    "startMs": 10000,
+    "endMs": 21000,
+    "timestampMs": 10000,
+    "confidence": null
+  },
+  {
+    "text": "Highlight both supporting assertions in the graph and open their original source versions.",
+    "startMs": 21000,
+    "endMs": 30000,
+    "timestampMs": 21000,
+    "confidence": null
+  },
+  {
+    "text": "Separate the effective date of a claim from the date the document made it visible.",
+    "startMs": 30000,
+    "endMs": 40000,
+    "timestampMs": 30000,
+    "confidence": null
+  },
+  {
+    "text": "In July, two source records claim ownership of Beacon Gateway. NexusGraph shows both.",
+    "startMs": 40000,
+    "endMs": 50000,
+    "timestampMs": 40000,
+    "confidence": null
+  },
+  {
+    "text": "Advance the recorded date to August. The retroactive retraction resolves the visible dispute.",
+    "startMs": 50000,
+    "endMs": 60000,
+    "timestampMs": 50000,
+    "confidence": null
+  },
+  {
+    "text": "Compare the evidence returned by BM25, iterative text search and bounded graph traversal.",
+    "startMs": 60000,
+    "endMs": 71000,
+    "timestampMs": 60000,
+    "confidence": null
+  },
+  {
+    "text": "On 384 held-out HotpotQA cases, graph plus text found the complete support set 70.3% of the time.",
+    "startMs": 71000,
+    "endMs": 84000,
+    "timestampMs": 71000,
+    "confidence": null
+  }
+]

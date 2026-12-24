@@ -1,0 +1,101 @@
+{
+  "name": "Meridian Systems",
+  "kind": "Original fictional corpus",
+  "valid": "2025-08-20",
+  "recorded": "2025-08-20",
+  "aliases": {
+    "Service": {
+      "Beacon Gateway": [
+        "BGW",
+        "Beacon Edge"
+      ],
+      "Harbor Store": [
+        "Harbor",
+        "Harbor Storage"
+      ],
+      "Signal Relay": [
+        "Relay"
+      ],
+      "Shadow Relay": [
+        "Relay"
+      ]
+    },
+    "Team": {
+      "Atlas Platform": [
+        "Atlas",
+        "Atlas Ops"
+      ],
+      "Edge Reliability": [
+        "Edge SRE"
+      ],
+      "Risk Engineering": [
+        "Risk Eng"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "id": "ownership",
+      "title": "Platform ownership ledger",
+      "recorded": "2024-01-08",
+      "source": "Architecture Council",
+      "file": "ownership-2024-01-08.md"
+    },
+    {
+      "id": "ownership",
+      "title": "Platform ownership ledger",
+      "recorded": "2025-06-12",
+      "source": "Architecture Council",
+      "file": "ownership-2025-06-12.md"
+    },
+    {
+      "id": "routing",
+      "title": "Beacon routing specification",
+      "recorded": "2025-02-20",
+      "source": "Network Engineering",
+      "file": "routing-2025-02-20.md"
+    },
+    {
+      "id": "planned",
+      "title": "Relay operating map",
+      "recorded": "2025-07-06",
+      "source": "Release Engineering",
+      "file": "planned-2025-07-06.md"
+    },
+    {
+      "id": "leadership",
+      "title": "On-call roster",
+      "recorded": "2025-04-15",
+      "source": "People Operations",
+      "file": "leadership-2025-04-15.md"
+    },
+    {
+      "id": "triage",
+      "title": "July ownership handover",
+      "recorded": "2025-07-10",
+      "source": "Service Review",
+      "file": "triage-2025-07-10.md"
+    },
+    {
+      "id": "correction",
+      "title": "August ownership correction",
+      "recorded": "2025-08-02",
+      "source": "Service Review",
+      "file": "correction-2025-08-02.md"
+    },
+    {
+      "id": "operations",
+      "title": "Operations field guide",
+      "recorded": "2025-05-04",
+      "source": "Site Reliability",
+      "file": "operations-2025-05-04.md"
+    },
+    {
+      "id": "continuity",
+      "title": "Regional continuity plan",
+      "recorded": "2025-05-18",
+      "source": "Risk Engineering",
+      "file": "continuity-2025-05-18.md"
+    }
+  ]
+}

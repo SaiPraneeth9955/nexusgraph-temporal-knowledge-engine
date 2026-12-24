@@ -1,0 +1,14 @@
+.venv/
+.python/
+.uv-cache/
+.local/
+__pycache__/
+*.sqlite*
+*.log
+node_modules/
+test-results/
+playwright-report/
+.pytest_cache/
+.ruff_cache/
+hotpot-preflight.html
+pypi-preflight.html

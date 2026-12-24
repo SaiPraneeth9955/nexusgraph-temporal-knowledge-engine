@@ -1,0 +1,21 @@
+{
+  "browser": {
+    "startTime": "2026-12-24T08:51:00.866Z",
+    "duration": 21712.603000000003,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "lighthouse": {
+    "performance": 0.88,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 1,
+    "lcp_ms": 1990.139,
+    "cls": 0.04276473636372407,
+    "version": "13.9.1"
+  },
+  "npm_audit_known_vulnerabilities": 0,
+  "pip_audit_known_vulnerabilities": 0
+}

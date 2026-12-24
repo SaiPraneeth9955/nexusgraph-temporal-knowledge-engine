@@ -1,0 +1,217 @@
+{
+  "mode": "fictional fixture verification",
+  "temporal": [
+    {
+      "id": "T01",
+      "question": "Who owns Beacon Gateway before the transfer?",
+      "valid": "2025-03-31",
+      "recorded": "2025-08-20",
+      "owner": "Atlas Platform",
+      "observed_owners": [
+        "Atlas Platform"
+      ],
+      "observed_state": "supported",
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "question": "Who owns Beacon Gateway on the transfer date?",
+      "valid": "2025-04-01",
+      "recorded": "2025-08-20",
+      "owner": "Edge Reliability",
+      "observed_owners": [
+        "Edge Reliability"
+      ],
+      "observed_state": "supported",
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "question": "Who was listed as owner before the delayed transfer record?",
+      "valid": "2025-05-03",
+      "recorded": "2025-05-03",
+      "owner": "Atlas Platform",
+      "observed_owners": [
+        "Atlas Platform"
+      ],
+      "observed_state": "supported",
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "question": "Who owns Beacon Gateway during the disputed period?",
+      "valid": "2025-07-19",
+      "recorded": "2025-07-19",
+      "owner": null,
+      "status": "conflict",
+      "observed_owners": [],
+      "observed_state": "conflict",
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "question": "Who owns Beacon Gateway in July after the correction was filed?",
+      "valid": "2025-07-19",
+      "recorded": "2025-08-20",
+      "owner": "Edge Reliability",
+      "observed_owners": [
+        "Edge Reliability"
+      ],
+      "observed_state": "supported",
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "question": "Who owns Beacon Gateway before observation begins?",
+      "valid": "2022-04-01",
+      "recorded": "2025-08-20",
+      "owner": null,
+      "status": "missing",
+      "observed_owners": [],
+      "observed_state": "missing",
+      "passed": true
+    }
+  ],
+  "resolution": [
+    {
+      "first": "BGW",
+      "second": "Beacon Gateway",
+      "types": [
+        "Service",
+        "Service"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Beacon Edge",
+      "second": "BGW",
+      "types": [
+        "Service",
+        "Service"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Harbor",
+      "second": "Harbor Store",
+      "types": [
+        "Service",
+        "Service"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Atlas",
+      "second": "Atlas Platform",
+      "types": [
+        "Team",
+        "Team"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Edge SRE",
+      "second": "Edge Reliability",
+      "types": [
+        "Team",
+        "Team"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Risk Eng",
+      "second": "Risk Engineering",
+      "types": [
+        "Team",
+        "Team"
+      ],
+      "same": true,
+      "exact": false,
+      "typed_alias": true
+    },
+    {
+      "first": "Atlas",
+      "second": "Atlas",
+      "types": [
+        "Service",
+        "Team"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    },
+    {
+      "first": "Harbor",
+      "second": "Harbor",
+      "types": [
+        "Team",
+        "Service"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    },
+    {
+      "first": "Signal Relay",
+      "second": "Shadow Relay",
+      "types": [
+        "Service",
+        "Service"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    },
+    {
+      "first": "Relay",
+      "second": "Shadow Relay",
+      "types": [
+        "Service",
+        "Service"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    },
+    {
+      "first": "Beacon Gateway",
+      "second": "Beacon Runbook",
+      "types": [
+        "Service",
+        "Document"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    },
+    {
+      "first": "Edge Reliability",
+      "second": "Risk Engineering",
+      "types": [
+        "Team",
+        "Team"
+      ],
+      "same": false,
+      "exact": false,
+      "typed_alias": false
+    }
+  ],
+  "provenance_valid": true,
+  "sqlite_integrity": "ok",
+  "timing": {
+    "build_ms": 335.856,
+    "duplicate_ingest_ms": 32.887,
+    "store_bytes": 118784,
+    "sqlite_version": "3.53.1"
+  }
+}

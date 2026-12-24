@@ -1,0 +1,64 @@
+{
+  "dataset": "fictional Meridian Systems",
+  "extraction": {
+    "deterministic": {
+      "entity": {
+        "tp": 51,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "relation": {
+        "tp": 34,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "assisted": {
+      "entity": {
+        "tp": 51,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "relation": {
+        "tp": 34,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "model_selection": {
+    "assisted_document_errors": 0,
+    "model_rejected_lines": 18,
+    "model_proposed_lines": 52
+  },
+  "resolution": {
+    "exact": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "typed_alias": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

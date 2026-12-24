@@ -1,0 +1,25 @@
+{
+  "name": "nexusgraph-workbench",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node --check web/app.js && node scripts/check-snapshot.mjs",
+    "test": "node --test tests/workbench.test.mjs",
+    "test:browser": "playwright test",
+    "capture": "node scripts/capture.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@remotion/captions": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "lighthouse": "13.9.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.551"
+  },
+  "overrides": {
+    "semver": "7.8.6"
+  }
+}

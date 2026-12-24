@@ -1,0 +1,32 @@
+[project]
+name = "nexusgraph-temporal-knowledge-engine"
+version = "0.1.0"
+description = "A provenance-first temporal knowledge workbench"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi==0.135.1", "uvicorn==0.41.0"]
+
+[project.scripts]
+nexusgraph = "nexusgraph.cli:main"
+
+[project.optional-dependencies]
+benchmark = [
+    "duckdb==1.4.4",
+]
+
+[dependency-groups]
+dev = [
+    "httpx==0.28.1",
+    "pytest==9.0.3",
+    "ruff==0.15.5",
+    "pip-audit==2.10.0",
+]
+
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nexusgraph"]
+
+[tool.ruff]
+line-length = 110

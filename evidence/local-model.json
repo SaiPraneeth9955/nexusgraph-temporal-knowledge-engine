@@ -1,0 +1,617 @@
+{
+  "answer_preflight": {
+    "qwen3:4b": [
+      {
+        "question": "Where does the storage service that Signal Relay depends on run?",
+        "expected": "West Basin",
+        "result": {
+          "status": "span-valid",
+          "answer": "West Basin",
+          "citations": [
+            {
+              "id": "adbda409531decf7e8574b37",
+              "quote": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01."
+            }
+          ]
+        },
+        "match": true,
+        "complete_reference_chain": false,
+        "cold_requested_ms": 10862.87
+      },
+      {
+        "question": "Which region houses Signal Relay's storage dependency?",
+        "expected": "West Basin",
+        "result": {
+          "status": "invalid",
+          "answer": null,
+          "citations": []
+        },
+        "match": false,
+        "complete_reference_chain": false,
+        "cold_requested_ms": 11945.74
+      },
+      {
+        "question": "Who approved the regional storage budget?",
+        "expected": null,
+        "result": {
+          "status": "abstained",
+          "answer": null,
+          "citations": []
+        },
+        "match": true,
+        "complete_reference_chain": false,
+        "cold_requested_ms": 7177.96
+      }
+    ],
+    "qwen2.5-coder:3b": [
+      {
+        "question": "Where does the storage service that Signal Relay depends on run?",
+        "expected": "West Basin",
+        "result": {
+          "status": "span-valid",
+          "answer": "West Basin",
+          "citations": [
+            {
+              "id": "adbda409531decf7e8574b37",
+              "quote": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01."
+            },
+            {
+              "id": "f47fe8896ca9c606155bea51",
+              "quote": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01."
+            }
+          ]
+        },
+        "match": true,
+        "complete_reference_chain": true,
+        "cold_requested_ms": 7637.78
+      },
+      {
+        "question": "Which region houses Signal Relay's storage dependency?",
+        "expected": "West Basin",
+        "result": {
+          "status": "span-valid",
+          "answer": "West Basin",
+          "citations": [
+            {
+              "id": "adbda409531decf7e8574b37",
+              "quote": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01."
+            },
+            {
+              "id": "f47fe8896ca9c606155bea51",
+              "quote": "Signal Relay [Service] depends on Harbor Store [Service] from 2024-07-01."
+            }
+          ]
+        },
+        "match": true,
+        "complete_reference_chain": true,
+        "cold_requested_ms": 7225.25
+      },
+      {
+        "question": "Who approved the regional storage budget?",
+        "expected": null,
+        "result": {
+          "status": "span-valid",
+          "answer": "Harbor Store",
+          "citations": [
+            {
+              "id": "adbda409531decf7e8574b37",
+              "quote": "Harbor Store [Service] runs in West Basin [Region] from 2024-01-01."
+            }
+          ]
+        },
+        "match": false,
+        "complete_reference_chain": false,
+        "cold_requested_ms": 6541.48
+      }
+    ]
+  },
+  "extraction": [
+    {
+      "source": "ownership-2024-01-08.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "model_trace": {
+        "proposed": 6,
+        "rejected": 2
+      },
+      "baseline_ms": 0.114,
+      "assisted_ms": 8914.54
+    },
+    {
+      "source": "ownership-2025-06-12.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "model_trace": {
+        "proposed": 7,
+        "rejected": 2
+      },
+      "baseline_ms": 0.078,
+      "assisted_ms": 8055.99
+    },
+    {
+      "source": "routing-2025-02-20.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "model_trace": {
+        "proposed": 7,
+        "rejected": 2
+      },
+      "baseline_ms": 0.104,
+      "assisted_ms": 7846.44
+    },
+    {
+      "source": "planned-2025-07-06.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "model_trace": {
+        "proposed": 7,
+        "rejected": 2
+      },
+      "baseline_ms": 0.065,
+      "assisted_ms": 7842.91
+    },
+    {
+      "source": "leadership-2025-04-15.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "model_trace": {
+        "proposed": 6,
+        "rejected": 2
+      },
+      "baseline_ms": 0.079,
+      "assisted_ms": 7636.24
+    },
+    {
+      "source": "triage-2025-07-10.md",
+      "expected": [
+        3
+      ],
+      "deterministic": [
+        3
+      ],
+      "assisted": [
+        3
+      ],
+      "model_trace": {
+        "proposed": 3,
+        "rejected": 2
+      },
+      "baseline_ms": 0.051,
+      "assisted_ms": 6670.31
+    },
+    {
+      "source": "correction-2025-08-02.md",
+      "expected": [
+        3
+      ],
+      "deterministic": [
+        3
+      ],
+      "assisted": [
+        3
+      ],
+      "model_trace": {
+        "proposed": 3,
+        "rejected": 2
+      },
+      "baseline_ms": 0.036,
+      "assisted_ms": 6672.72
+    },
+    {
+      "source": "operations-2025-05-04.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "model_trace": {
+        "proposed": 7,
+        "rejected": 2
+      },
+      "baseline_ms": 0.101,
+      "assisted_ms": 7868.75
+    },
+    {
+      "source": "continuity-2025-05-18.md",
+      "expected": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "deterministic": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "assisted": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "model_trace": {
+        "proposed": 6,
+        "rejected": 2
+      },
+      "baseline_ms": 0.102,
+      "assisted_ms": 7647.28
+    }
+  ],
+  "baseline_mean_ms": 0.0811111111111111,
+  "gpu_device_wide_samples_mib": [
+    294,
+    285,
+    285,
+    285,
+    285,
+    294,
+    348,
+    348,
+    348,
+    2210,
+    2210,
+    2210,
+    2210,
+    2210,
+    2210,
+    2628,
+    2638,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    285,
+    285,
+    316,
+    348,
+    285,
+    285,
+    285,
+    348,
+    348,
+    348,
+    348,
+    2210,
+    2628,
+    2638,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    285,
+    285,
+    285,
+    285,
+    334,
+    285,
+    348,
+    348,
+    348,
+    348,
+    2210,
+    2466,
+    2638,
+    2640,
+    2640,
+    285,
+    285,
+    348,
+    285,
+    304,
+    348,
+    2184,
+    2184,
+    2184,
+    2184,
+    2374,
+    2390,
+    2392,
+    2392,
+    2392,
+    2392,
+    2392,
+    285,
+    285,
+    332,
+    334,
+    285,
+    285,
+    285,
+    348,
+    2184,
+    2374,
+    2390,
+    2392,
+    2392,
+    2392,
+    2392,
+    2392,
+    1852,
+    285,
+    285,
+    285,
+    285,
+    326,
+    306,
+    294,
+    348,
+    2184,
+    2374,
+    2390,
+    2392,
+    2392,
+    2392,
+    285,
+    285,
+    285,
+    285,
+    348,
+    348,
+    348,
+    2210,
+    2210,
+    2210,
+    2210,
+    2210,
+    2210,
+    2628,
+    2638,
+    2640,
+    2640,
+    2640,
+    2640,
+    285,
+    285,
+    285,
+    285,
+    285,
+    285,
+    285,
+    348,
+    348,
+    348,
+    2210,
+    2210,
+    2636,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    285,
+    285,
+    285,
+    285,
+    285,
+    285,
+    348,
+    348,
+    348,
+    2210,
+    2210,
+    2628,
+    2638,
+    2640,
+    2640,
+    2640,
+    2640,
+    285,
+    285,
+    285,
+    285,
+    285,
+    285,
+    285,
+    348,
+    348,
+    348,
+    2210,
+    2628,
+    2638,
+    2640,
+    2640,
+    2640,
+    2640,
+    2640,
+    277,
+    286,
+    340,
+    277,
+    277,
+    277,
+    340,
+    340,
+    340,
+    2202,
+    2202,
+    2626,
+    2630,
+    2632,
+    2632,
+    2632,
+    277,
+    277,
+    277,
+    277,
+    277,
+    277,
+    277,
+    340,
+    340,
+    340,
+    2202,
+    2620,
+    2630,
+    2632,
+    2632,
+    277,
+    277,
+    277,
+    277,
+    286,
+    318,
+    340,
+    340,
+    340,
+    2202,
+    2202,
+    2628,
+    2632,
+    2632,
+    2632,
+    277,
+    277,
+    277,
+    277,
+    290,
+    320,
+    340,
+    340,
+    340,
+    340,
+    2202,
+    2620,
+    2630,
+    2632,
+    2632,
+    2632,
+    2632,
+    277,
+    277,
+    277,
+    277,
+    277,
+    277,
+    277,
+    340,
+    340,
+    340,
+    2202,
+    2202,
+    2630,
+    2632,
+    2632,
+    2632,
+    2632
+  ],
+  "peak_device_wide_mib": 2640
+}

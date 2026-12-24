@@ -1,0 +1,5 @@
+# Local generation follow-up
+
+Evaluate a prespecified 48-question subset of the already frozen HotpotQA cohort. Order case IDs by the SHA-256 of "nexus-answer-6419:" followed by the ID. Take the first 48 with no filtering on retrieval success, type, or known answer. Compare lexical plus dense with graph plus text under identical input and output bounds. Choose Qwen3 4B for its instruction-tuned role and use the same extractive prompt, seeded decoding, and schema in both arms. Record failures and abstentions as outcomes. This follow-up is exploratory and the sample is too small for a fine-grained comparison.
+
+Report normalized answer exact match and token F1. A yes/no/noanswer mismatch gets zero F1, consistent with HotpotQA normalization. On returned citations, score sentence-level support and joint answer/support F1 and exact match. A valid citation resolves to an exact quote that contains the answer in at least one selected span. This check does not test full entailment. Comparison answers such as yes or no can fail the extractive contract even with sufficient passages. Report this as a limitation of the generator design.

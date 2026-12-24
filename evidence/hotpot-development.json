@@ -1,0 +1,3961 @@
+{
+  "cohort": "development",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+  "model": "nomic-embed-text:latest",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "summary": {
+    "n": 48,
+    "methods": {
+      "bm25": {
+        "precision": 0.21614583333333334,
+        "recall": 0.736111111111111,
+        "f1": 0.33131313131313134,
+        "complete": 0.4166666666666667,
+        "mrr": 0.8072916666666666,
+        "sentences": 8,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.41304347826086957,
+          "comparison": 0.5
+        }
+      },
+      "dense": {
+        "precision": 0.24739583333333334,
+        "recall": 0.84375,
+        "f1": 0.37916666666666665,
+        "complete": 0.6666666666666666,
+        "mrr": 0.8993055555555556,
+        "sentences": 8,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.6521739130434783,
+          "comparison": 1
+        }
+      },
+      "hybrid": {
+        "precision": 0.23958333333333334,
+        "recall": 0.8229166666666666,
+        "f1": 0.3680555555555556,
+        "complete": 0.6041666666666666,
+        "mrr": 0.8645833333333334,
+        "sentences": 8,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.5869565217391305,
+          "comparison": 1
+        }
+      },
+      "iterative": {
+        "precision": 0.22395833333333334,
+        "recall": 0.7638888888888888,
+        "f1": 0.3434343434343434,
+        "complete": 0.4583333333333333,
+        "mrr": 0.8126984126984127,
+        "sentences": 8,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.45652173913043476,
+          "comparison": 0.5
+        }
+      },
+      "graph": {
+        "precision": 0.2606894841269841,
+        "recall": 0.7951388888888888,
+        "f1": 0.3853159571909572,
+        "complete": 0.5833333333333334,
+        "mrr": 0.8559027777777778,
+        "sentences": 7.458333333333333,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.5869565217391305,
+          "comparison": 0.5
+        }
+      },
+      "graph-hybrid": {
+        "precision": 0.2526041666666667,
+        "recall": 0.8715277777777778,
+        "f1": 0.388510101010101,
+        "complete": 0.7291666666666666,
+        "mrr": 0.8345734126984127,
+        "sentences": 8,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.717391304347826,
+          "comparison": 1
+        }
+      },
+      "graph-no-rank": {
+        "precision": 0.18777281746031746,
+        "recall": 0.5572916666666666,
+        "f1": 0.2746467652717653,
+        "complete": 0.3333333333333333,
+        "mrr": 0.4493799603174603,
+        "sentences": 7.458333333333333,
+        "failures": 0,
+        "by_type": {
+          "bridge": 0.30434782608695654,
+          "comparison": 1
+        }
+      }
+    },
+    "graph_hybrid_minus_iterative": {
+      "difference": 0.2708333333333333,
+      "source_groups": 48,
+      "bootstrap_draws": 2000,
+      "ci95": [
+        0.14583333333333334,
+        0.3958333333333333
+      ]
+    },
+    "median_stage_ms": {
+      "bm25_rank_ms": 1.2597500026458874,
+      "graph_build_rank_ms": 2.010550000704825,
+      "iterative_extra_rank_ms": 0.6222500014700927,
+      "embedding_miss_ms": 549.6911999944132,
+      "dense_rank_ms": 6.48535000073025
+    }
+  },
+  "cases": [
+    {
+      "id": "5ab916e155429919ba4e23a4",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.5714285714285715,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 5,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.5714285714285715,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 5,
+          "failure": null
+        }
+      },
+      "group": "cd27c2f25911886b",
+      "candidate_sentences": 26,
+      "timings": {
+        "bm25_rank_ms": 0.7874000002630055,
+        "graph_build_rank_ms": 1.195799995912239,
+        "iterative_extra_rank_ms": 0.5591999943135306,
+        "embedding_miss_ms": 358.4763000108069,
+        "embedded_sentences": 26,
+        "dense_rank_ms": 5.844700004672632
+      }
+    },
+    {
+      "id": "5a90503755429916514e7470",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.2,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "6c6cc53414cfb93c",
+      "candidate_sentences": 50,
+      "timings": {
+        "bm25_rank_ms": 2.4974999978439882,
+        "graph_build_rank_ms": 4.121999998460524,
+        "iterative_extra_rank_ms": 1.153000004705973,
+        "embedding_miss_ms": 678.9233999879798,
+        "embedded_sentences": 50,
+        "dense_rank_ms": 9.590300003765151
+      }
+    },
+    {
+      "id": "5a8bb29b554299240d9c2089",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "f9141d07cb96a8f6",
+      "candidate_sentences": 37,
+      "timings": {
+        "bm25_rank_ms": 0.9153999999398366,
+        "graph_build_rank_ms": 1.3104999961797148,
+        "iterative_extra_rank_ms": 0.4557999927783385,
+        "embedding_miss_ms": 522.7814999961993,
+        "embedded_sentences": 37,
+        "dense_rank_ms": 4.808900004718453
+      }
+    },
+    {
+      "id": "5a7252db5542990c210a4104",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.25,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "83b1986b10295822",
+      "candidate_sentences": 60,
+      "timings": {
+        "bm25_rank_ms": 2.403299993602559,
+        "graph_build_rank_ms": 4.096499993465841,
+        "iterative_extra_rank_ms": 1.556099989102222,
+        "embedding_miss_ms": 785.3885000076843,
+        "embedded_sentences": 60,
+        "dense_rank_ms": 10.485499995411374
+      }
+    },
+    {
+      "id": "5ac3e5de554299204fd21ebc",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "079d71309e3b954d",
+      "candidate_sentences": 46,
+      "timings": {
+        "bm25_rank_ms": 1.0389000090071931,
+        "graph_build_rank_ms": 1.4579000126104802,
+        "iterative_extra_rank_ms": 0.3862000012304634,
+        "embedding_miss_ms": 702.9821000032825,
+        "embedded_sentences": 46,
+        "dense_rank_ms": 9.257300000172108
+      }
+    },
+    {
+      "id": "5aba9db7554299232ef4a361",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.14285714285714285,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "03cf7241c9849ee3",
+      "candidate_sentences": 28,
+      "timings": {
+        "bm25_rank_ms": 0.9873999952105805,
+        "graph_build_rank_ms": 1.8579000025056303,
+        "iterative_extra_rank_ms": 0.34080000477842987,
+        "embedding_miss_ms": 414.245399995707,
+        "embedded_sentences": 28,
+        "dense_rank_ms": 6.293500002357177
+      }
+    },
+    {
+      "id": "5abec8e45542997ec76fd364",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "0a9b768b7ae16ff4",
+      "candidate_sentences": 38,
+      "timings": {
+        "bm25_rank_ms": 1.8254000024171546,
+        "graph_build_rank_ms": 2.9039999935775995,
+        "iterative_extra_rank_ms": 0.57409999135416,
+        "embedding_miss_ms": 548.8096999906702,
+        "embedded_sentences": 38,
+        "dense_rank_ms": 6.166999999550171
+      }
+    },
+    {
+      "id": "5abface75542990832d3a196",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "1bf81d2e9670f115",
+      "candidate_sentences": 45,
+      "timings": {
+        "bm25_rank_ms": 1.9259999971836805,
+        "graph_build_rank_ms": 3.8020000065444037,
+        "iterative_extra_rank_ms": 1.1621000012382865,
+        "embedding_miss_ms": 659.2557999974815,
+        "embedded_sentences": 45,
+        "dense_rank_ms": 6.677199999103323
+      }
+    },
+    {
+      "id": "5a89e4585542992e4fca8454",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 6,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 6,
+          "failure": null
+        }
+      },
+      "group": "266884b78c394096",
+      "candidate_sentences": 43,
+      "timings": {
+        "bm25_rank_ms": 1.8409999902360141,
+        "graph_build_rank_ms": 2.7285999967716634,
+        "iterative_extra_rank_ms": 0.6379000114975497,
+        "embedding_miss_ms": 622.8245999955107,
+        "embedded_sentences": 43,
+        "dense_rank_ms": 9.768499992787838
+      }
+    },
+    {
+      "id": "5ae2dd2055429928c423950d",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "1507653778476b44",
+      "candidate_sentences": 42,
+      "timings": {
+        "bm25_rank_ms": 0.945699997828342,
+        "graph_build_rank_ms": 2.2021999902790412,
+        "iterative_extra_rank_ms": 0.5069999897386879,
+        "embedding_miss_ms": 602.3782999982359,
+        "embedded_sentences": 42,
+        "dense_rank_ms": 5.194600002141669
+      }
+    },
+    {
+      "id": "5ac02880554299012d1db5c0",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "f16ea557f1f7e73d",
+      "candidate_sentences": 35,
+      "timings": {
+        "bm25_rank_ms": 0.7996000058483332,
+        "graph_build_rank_ms": 1.4586000033887103,
+        "iterative_extra_rank_ms": 0.7304000027943403,
+        "embedding_miss_ms": 489.91859999659937,
+        "embedded_sentences": 35,
+        "dense_rank_ms": 7.4382999882800505
+      }
+    },
+    {
+      "id": "5ab614e5554299488d4d9a9c",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "8260b254d47a4dc8",
+      "candidate_sentences": 37,
+      "timings": {
+        "bm25_rank_ms": 1.6365000046789646,
+        "graph_build_rank_ms": 2.6440999936312437,
+        "iterative_extra_rank_ms": 0.6006000039633363,
+        "embedding_miss_ms": 550.5726999981562,
+        "embedded_sentences": 37,
+        "dense_rank_ms": 6.740699987858534
+      }
+    },
+    {
+      "id": "5ab28c73554299340b525512",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "0f47428e464fdd1b",
+      "candidate_sentences": 49,
+      "timings": {
+        "bm25_rank_ms": 2.0157999970251694,
+        "graph_build_rank_ms": 3.1318999972427264,
+        "iterative_extra_rank_ms": 0.8385999972233549,
+        "embedding_miss_ms": 752.9054999904474,
+        "embedded_sentences": 49,
+        "dense_rank_ms": 8.543400006601587
+      }
+    },
+    {
+      "id": "5a8f9b8c5542997ba9cb32e6",
+      "type": "comparison",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "296f7eed36614db9",
+      "candidate_sentences": 44,
+      "timings": {
+        "bm25_rank_ms": 1.683099995716475,
+        "graph_build_rank_ms": 2.9553000058513135,
+        "iterative_extra_rank_ms": 0.8050000033108518,
+        "embedding_miss_ms": 621.5757000027224,
+        "embedded_sentences": 44,
+        "dense_rank_ms": 5.491299991263077
+      }
+    },
+    {
+      "id": "5a883c175542997e5c09a5ae",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "e21df0342b7914cb",
+      "candidate_sentences": 32,
+      "timings": {
+        "bm25_rank_ms": 0.8880000095814466,
+        "graph_build_rank_ms": 1.2032000086037442,
+        "iterative_extra_rank_ms": 0.251900011789985,
+        "embedding_miss_ms": 489.9598999909358,
+        "embedded_sentences": 32,
+        "dense_rank_ms": 4.058599995914847
+      }
+    },
+    {
+      "id": "5a90206155429933b8a20481",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "e770204ed24f1447",
+      "candidate_sentences": 35,
+      "timings": {
+        "bm25_rank_ms": 0.9442000009585172,
+        "graph_build_rank_ms": 1.705299990135245,
+        "iterative_extra_rank_ms": 0.4675999953178689,
+        "embedding_miss_ms": 496.06810000841506,
+        "embedded_sentences": 35,
+        "dense_rank_ms": 7.712799997534603
+      }
+    },
+    {
+      "id": "5ac048cc554299294b218f73",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "9acc4baee9c19d2e",
+      "candidate_sentences": 48,
+      "timings": {
+        "bm25_rank_ms": 1.2275000044610351,
+        "graph_build_rank_ms": 1.4909000019542873,
+        "iterative_extra_rank_ms": 0.33760000951588154,
+        "embedding_miss_ms": 607.8292000020156,
+        "embedded_sentences": 48,
+        "dense_rank_ms": 5.9422000049380586
+      }
+    },
+    {
+      "id": "5ae796af554299540e5a5623",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "fac6d88784900b7b",
+      "candidate_sentences": 45,
+      "timings": {
+        "bm25_rank_ms": 0.9257000056095421,
+        "graph_build_rank_ms": 1.4277000009315088,
+        "iterative_extra_rank_ms": 0.3419999993639067,
+        "embedding_miss_ms": 577.9091000003973,
+        "embedded_sentences": 45,
+        "dense_rank_ms": 7.044800004223362
+      }
+    },
+    {
+      "id": "5add00775542992c1e3a2503",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.25,
+          "f1": 0.16666666666666666,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "965846c532c9a3be",
+      "candidate_sentences": 29,
+      "timings": {
+        "bm25_rank_ms": 1.43269999534823,
+        "graph_build_rank_ms": 2.1643999934894964,
+        "iterative_extra_rank_ms": 1.0426999942865223,
+        "embedding_miss_ms": 403.5827000043355,
+        "embedded_sentences": 29,
+        "dense_rank_ms": 3.6683999933302402
+      }
+    },
+    {
+      "id": "5a7d26fd554299452d57bb2a",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.7499999999999999,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 5,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.7499999999999999,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 5,
+          "failure": null
+        }
+      },
+      "group": "fa91be17e80a1bfd",
+      "candidate_sentences": 33,
+      "timings": {
+        "bm25_rank_ms": 0.9835999953793362,
+        "graph_build_rank_ms": 2.138999989256263,
+        "iterative_extra_rank_ms": 0.8617999992566183,
+        "embedding_miss_ms": 491.85839999699965,
+        "embedded_sentences": 33,
+        "dense_rank_ms": 7.112599996617064
+      }
+    },
+    {
+      "id": "5a78e9a2554299148911f995",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "2ed326bd28a24e0a",
+      "candidate_sentences": 59,
+      "timings": {
+        "bm25_rank_ms": 1.5721999952802435,
+        "graph_build_rank_ms": 1.8734999903244898,
+        "iterative_extra_rank_ms": 0.4680999991251156,
+        "embedding_miss_ms": 834.415600009379,
+        "embedded_sentences": 59,
+        "dense_rank_ms": 12.958699997398071
+      }
+    },
+    {
+      "id": "5a7e3c6e5542994959419937",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 6,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "complete": 1,
+          "mrr": 0.2,
+          "sentences": 6,
+          "failure": null
+        }
+      },
+      "group": "c0fe61891c3df6d8",
+      "candidate_sentences": 43,
+      "timings": {
+        "bm25_rank_ms": 1.7684000049484894,
+        "graph_build_rank_ms": 2.714399990509264,
+        "iterative_extra_rank_ms": 0.9573999996064231,
+        "embedding_miss_ms": 544.312700003502,
+        "embedded_sentences": 41,
+        "dense_rank_ms": 5.3361999889602885
+      }
+    },
+    {
+      "id": "5a7ba11d554299294a54aa39",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "f1": 0.5,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 5,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "f1": 0.5,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 5,
+          "failure": null
+        }
+      },
+      "group": "738e0d1d21fda14f",
+      "candidate_sentences": 49,
+      "timings": {
+        "bm25_rank_ms": 1.0812999971676618,
+        "graph_build_rank_ms": 1.50529999518767,
+        "iterative_extra_rank_ms": 0.836199993500486,
+        "embedding_miss_ms": 634.167800002615,
+        "embedded_sentences": 49,
+        "dense_rank_ms": 10.67569998849649
+      }
+    },
+    {
+      "id": "5a7499eb55429929fddd8470",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "7a0f0f9dc7f3b6ee",
+      "candidate_sentences": 54,
+      "timings": {
+        "bm25_rank_ms": 2.259699991554953,
+        "graph_build_rank_ms": 3.7484000058611855,
+        "iterative_extra_rank_ms": 1.923300005728379,
+        "embedding_miss_ms": 696.5909999998985,
+        "embedded_sentences": 54,
+        "dense_rank_ms": 7.275299998582341
+      }
+    },
+    {
+      "id": "5add1aa65542990d50227de1",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 0.14285714285714285,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "b65288c5a34823bc",
+      "candidate_sentences": 35,
+      "timings": {
+        "bm25_rank_ms": 0.8469000022159889,
+        "graph_build_rank_ms": 1.1924999998882413,
+        "iterative_extra_rank_ms": 0.6700999947497621,
+        "embedding_miss_ms": 492.3341999965487,
+        "embedded_sentences": 35,
+        "dense_rank_ms": 5.150600001798011
+      }
+    },
+    {
+      "id": "5a8dbc8b554299441c6ba077",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.14285714285714285,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "e480c4876c81ead7",
+      "candidate_sentences": 28,
+      "timings": {
+        "bm25_rank_ms": 0.8398000063607469,
+        "graph_build_rank_ms": 1.141000000643544,
+        "iterative_extra_rank_ms": 0.3480000013951212,
+        "embedding_miss_ms": 378.45579998975154,
+        "embedded_sentences": 28,
+        "dense_rank_ms": 6.2464999937219545
+      }
+    },
+    {
+      "id": "5a9042825542990a984935d6",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "4bb7fe83d1d237b7",
+      "candidate_sentences": 82,
+      "timings": {
+        "bm25_rank_ms": 3.196100005879998,
+        "graph_build_rank_ms": 6.207300000824034,
+        "iterative_extra_rank_ms": 1.6573999891988933,
+        "embedding_miss_ms": 1231.0730000026524,
+        "embedded_sentences": 82,
+        "dense_rank_ms": 10.546499994234182
+      }
+    },
+    {
+      "id": "5a8b448255429971feec468c",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.25,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.14285714285714285,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "b0b049177afab429",
+      "candidate_sentences": 25,
+      "timings": {
+        "bm25_rank_ms": 0.6716000061715022,
+        "graph_build_rank_ms": 1.0980000079143792,
+        "iterative_extra_rank_ms": 0.21869999181944877,
+        "embedding_miss_ms": 352.35039998951834,
+        "embedded_sentences": 25,
+        "dense_rank_ms": 3.2768999953987077
+      }
+    },
+    {
+      "id": "5adfa22655429942ec259ac4",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 3,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 3,
+          "failure": null
+        }
+      },
+      "group": "77e6f78af45f649c",
+      "candidate_sentences": 71,
+      "timings": {
+        "bm25_rank_ms": 14.867400008370169,
+        "graph_build_rank_ms": 5.344300006981939,
+        "iterative_extra_rank_ms": 1.615400004084222,
+        "embedding_miss_ms": 1003.341100004036,
+        "embedded_sentences": 71,
+        "dense_rank_ms": 8.76879999123048
+      }
+    },
+    {
+      "id": "5ae358c05542990afbd1e10f",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "a58a915f2c396e8e",
+      "candidate_sentences": 40,
+      "timings": {
+        "bm25_rank_ms": 1.0331999947084114,
+        "graph_build_rank_ms": 1.7355999880237505,
+        "iterative_extra_rank_ms": 0.2893000055337325,
+        "embedding_miss_ms": 533.3994000102393,
+        "embedded_sentences": 40,
+        "dense_rank_ms": 5.118000000948086
+      }
+    },
+    {
+      "id": "5adddb415542992200553b61",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "145663272e60b1bd",
+      "candidate_sentences": 34,
+      "timings": {
+        "bm25_rank_ms": 0.797100001364015,
+        "graph_build_rank_ms": 1.301299998885952,
+        "iterative_extra_rank_ms": 0.5005000130040571,
+        "embedding_miss_ms": 454.81520000612363,
+        "embedded_sentences": 34,
+        "dense_rank_ms": 7.852499998989515
+      }
+    },
+    {
+      "id": "5ade90aa554299728e26c733",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "123ab93fb7ac4a77",
+      "candidate_sentences": 24,
+      "timings": {
+        "bm25_rank_ms": 1.072400002158247,
+        "graph_build_rank_ms": 1.8838999967556447,
+        "iterative_extra_rank_ms": 0.5388999998103827,
+        "embedding_miss_ms": 338.44089999911375,
+        "embedded_sentences": 24,
+        "dense_rank_ms": 3.309299994725734
+      }
+    },
+    {
+      "id": "5a7b76225542997c3ec9719c",
+      "type": "comparison",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "226b18e86e3cfcfa",
+      "candidate_sentences": 27,
+      "timings": {
+        "bm25_rank_ms": 1.3085000100545585,
+        "graph_build_rank_ms": 2.1847000025445595,
+        "iterative_extra_rank_ms": 0.7986999989952892,
+        "embedding_miss_ms": 394.30309999443125,
+        "embedded_sentences": 27,
+        "dense_rank_ms": 6.265400006668642
+      }
+    },
+    {
+      "id": "5a8ef1e35542995a26add57a",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.14285714285714285,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.25,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.125,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "7ec40fdf159acf22",
+      "candidate_sentences": 49,
+      "timings": {
+        "bm25_rank_ms": 1.9231999904150143,
+        "graph_build_rank_ms": 3.403099995921366,
+        "iterative_extra_rank_ms": 1.4234999980544671,
+        "embedding_miss_ms": 675.1141999993706,
+        "embedded_sentences": 49,
+        "dense_rank_ms": 9.44960000924766
+      }
+    },
+    {
+      "id": "5a8016215542992bc0c4a6a3",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.25,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 0.2,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1": 0.4444444444444445,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 7,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1": 0.4444444444444445,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 7,
+          "failure": null
+        }
+      },
+      "group": "24a9874dce0a59cb",
+      "candidate_sentences": 33,
+      "timings": {
+        "bm25_rank_ms": 1.4300000038929284,
+        "graph_build_rank_ms": 1.8299000075785443,
+        "iterative_extra_rank_ms": 0.9366000012960285,
+        "embedding_miss_ms": 460.577399993781,
+        "embedded_sentences": 33,
+        "dense_rank_ms": 4.582800000207499
+      }
+    },
+    {
+      "id": "5ab266b5554299340b5254b4",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "63e801f5be9d07d9",
+      "candidate_sentences": 87,
+      "timings": {
+        "bm25_rank_ms": 2.2552000009454787,
+        "graph_build_rank_ms": 3.234899995732121,
+        "iterative_extra_rank_ms": 0.7436000014422461,
+        "embedding_miss_ms": 1206.5237000060733,
+        "embedded_sentences": 87,
+        "dense_rank_ms": 13.988200007588603
+      }
+    },
+    {
+      "id": "5ae69fa755429908198fa66c",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "be3ec4a0ae3ef9ad",
+      "candidate_sentences": 67,
+      "timings": {
+        "bm25_rank_ms": 2.8900999895995483,
+        "graph_build_rank_ms": 4.792799998540431,
+        "iterative_extra_rank_ms": 1.2571999977808446,
+        "embedding_miss_ms": 935.2657000126783,
+        "embedded_sentences": 67,
+        "dense_rank_ms": 12.459799996577203
+      }
+    },
+    {
+      "id": "5a8d841955429941ae14dfe6",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "302052c44460cd28",
+      "candidate_sentences": 30,
+      "timings": {
+        "bm25_rank_ms": 0.6880000000819564,
+        "graph_build_rank_ms": 1.316099995165132,
+        "iterative_extra_rank_ms": 0.19979999342467636,
+        "embedding_miss_ms": 407.6394000003347,
+        "embedded_sentences": 30,
+        "dense_rank_ms": 4.770799991092645
+      }
+    },
+    {
+      "id": "5ac3ce74554299204fd21e71",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "98a99db4a68544bd",
+      "candidate_sentences": 35,
+      "timings": {
+        "bm25_rank_ms": 0.9129999962169677,
+        "graph_build_rank_ms": 1.4158999983919784,
+        "iterative_extra_rank_ms": 0.4338999860920012,
+        "embedding_miss_ms": 477.77169999608304,
+        "embedded_sentences": 35,
+        "dense_rank_ms": 7.186300004832447
+      }
+    },
+    {
+      "id": "5ae5be02554299546bf82f3e",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1": 0.4444444444444445,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 7,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1": 0.4444444444444445,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 7,
+          "failure": null
+        }
+      },
+      "group": "86b5ea65bb052e88",
+      "candidate_sentences": 106,
+      "timings": {
+        "bm25_rank_ms": 3.542199992807582,
+        "graph_build_rank_ms": 3.660399990621954,
+        "iterative_extra_rank_ms": 1.0728999914135784,
+        "embedding_miss_ms": 1486.687200012966,
+        "embedded_sentences": 106,
+        "dense_rank_ms": 18.021099996985868
+      }
+    },
+    {
+      "id": "5ab98608554299131ca42362",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 4,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 4,
+          "failure": null
+        }
+      },
+      "group": "7dd1b155059f3283",
+      "candidate_sentences": 42,
+      "timings": {
+        "bm25_rank_ms": 1.7338000034214929,
+        "graph_build_rank_ms": 2.909399991040118,
+        "iterative_extra_rank_ms": 0.7016000017756596,
+        "embedding_miss_ms": 585.1499999989755,
+        "embedded_sentences": 42,
+        "dense_rank_ms": 7.446799994795583
+      }
+    },
+    {
+      "id": "5ac5630e5542993e66e823d5",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "complete": 0,
+          "mrr": 0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "f1f2d78af52b7598",
+      "candidate_sentences": 23,
+      "timings": {
+        "bm25_rank_ms": 1.2920000008307397,
+        "graph_build_rank_ms": 2.26239999756217,
+        "iterative_extra_rank_ms": 0.45790000876877457,
+        "embedding_miss_ms": 379.9005000037141,
+        "embedded_sentences": 23,
+        "dense_rank_ms": 3.8883999950485304
+      }
+    },
+    {
+      "id": "5ae1319c55429920d5234301",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "7711023698590bff",
+      "candidate_sentences": 36,
+      "timings": {
+        "bm25_rank_ms": 10.478900003363378,
+        "graph_build_rank_ms": 2.137200004654005,
+        "iterative_extra_rank_ms": 1.2817999959224835,
+        "embedding_miss_ms": 503.61650000559166,
+        "embedded_sentences": 36,
+        "dense_rank_ms": 4.155399990850128
+      }
+    },
+    {
+      "id": "5a78ad26554299148911f913",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "4eb1c51916a46bdc",
+      "candidate_sentences": 45,
+      "timings": {
+        "bm25_rank_ms": 0.8986999891931191,
+        "graph_build_rank_ms": 1.266599996597506,
+        "iterative_extra_rank_ms": 0.3642999945441261,
+        "embedding_miss_ms": 636.3770000025397,
+        "embedded_sentences": 45,
+        "dense_rank_ms": 4.624499997589737
+      }
+    },
+    {
+      "id": "5a8b770f5542995d1e6f13a7",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.125,
+          "recall": 0.3333333333333333,
+          "f1": 0.18181818181818182,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.16666666666666666,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.3333333333333333,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.2,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "c8e295b868b4bd59",
+      "candidate_sentences": 47,
+      "timings": {
+        "bm25_rank_ms": 0.8382000087294728,
+        "graph_build_rank_ms": 1.8262000085087493,
+        "iterative_extra_rank_ms": 0.48380000225733966,
+        "embedding_miss_ms": 605.6477000092855,
+        "embedded_sentences": 47,
+        "dense_rank_ms": 4.679399993619882
+      }
+    },
+    {
+      "id": "5a810221554299260e20a1f9",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "7a1aafd874b66620",
+      "candidate_sentences": 25,
+      "timings": {
+        "bm25_rank_ms": 0.557100007426925,
+        "graph_build_rank_ms": 0.8592999947723001,
+        "iterative_extra_rank_ms": 0.6065999914426357,
+        "embedding_miss_ms": 349.9569999985397,
+        "embedded_sentences": 25,
+        "dense_rank_ms": 2.6588000037008896
+      }
+    },
+    {
+      "id": "5ae0a48155429945ae9593df",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        }
+      },
+      "group": "e6d3504a2c7295ea",
+      "candidate_sentences": 39,
+      "timings": {
+        "bm25_rank_ms": 0.8991999930003658,
+        "graph_build_rank_ms": 1.2080000014975667,
+        "iterative_extra_rank_ms": 0.33590001112315804,
+        "embedding_miss_ms": 516.0692000063136,
+        "embedded_sentences": 39,
+        "dense_rank_ms": 3.871900000376627
+      }
+    },
+    {
+      "id": "5a75404a55429916b01642be",
+      "type": "bridge",
+      "level": "hard",
+      "methods": {
+        "bm25": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "dense": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "iterative": {
+          "precision": 0.25,
+          "recall": 0.6666666666666666,
+          "f1": 0.36363636363636365,
+          "complete": 0,
+          "mrr": 0.5,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 6,
+          "failure": null
+        },
+        "graph-hybrid": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 8,
+          "failure": null
+        },
+        "graph-no-rank": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "complete": 1,
+          "mrr": 1.0,
+          "sentences": 6,
+          "failure": null
+        }
+      },
+      "group": "d847ca160361c20b",
+      "candidate_sentences": 90,
+      "timings": {
+        "bm25_rank_ms": 1.6444999928353354,
+        "graph_build_rank_ms": 3.2319000019924715,
+        "iterative_extra_rank_ms": 0.8140999998431653,
+        "embedding_miss_ms": 623.1149999948684,
+        "embedded_sentences": 48,
+        "dense_rank_ms": 9.595699986675754
+      }
+    }
+  ]
+}

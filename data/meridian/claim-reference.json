@@ -1,0 +1,190 @@
+{
+  "ownership-2024-01-08.md": [
+    [
+      "Atlas Platform",
+      "OWNS",
+      "Beacon Gateway"
+    ],
+    [
+      "Atlas Platform",
+      "OWNS",
+      "Signal Relay"
+    ],
+    [
+      "Risk Engineering",
+      "OWNS",
+      "Sentinel Monitor"
+    ],
+    [
+      "Data Operations",
+      "OWNS",
+      "Harbor Store"
+    ]
+  ],
+  "ownership-2025-06-12.md": [
+    [
+      "Atlas Platform",
+      "OWNS",
+      "Beacon Gateway"
+    ],
+    [
+      "Edge Reliability",
+      "OWNS",
+      "Beacon Gateway"
+    ],
+    [
+      "Atlas Platform",
+      "OWNS",
+      "Signal Relay"
+    ],
+    [
+      "Risk Engineering",
+      "OWNS",
+      "Sentinel Monitor"
+    ],
+    [
+      "Data Operations",
+      "OWNS",
+      "Harbor Store"
+    ]
+  ],
+  "routing-2025-02-20.md": [
+    [
+      "BGW",
+      "DEPENDS_ON",
+      "Signal Relay"
+    ],
+    [
+      "Beacon Gateway",
+      "DEPENDS_ON",
+      "Sentinel Monitor"
+    ],
+    [
+      "Beacon Gateway",
+      "RUNS_IN",
+      "North Quay"
+    ],
+    [
+      "Signal Relay",
+      "DEPENDS_ON",
+      "Harbor Store"
+    ],
+    [
+      "Signal Relay",
+      "RUNS_IN",
+      "North Quay"
+    ]
+  ],
+  "planned-2025-07-06.md": [
+    [
+      "Atlas",
+      "DEPENDS_ON",
+      "Harbor Store"
+    ],
+    [
+      "Atlas",
+      "RUNS_IN",
+      "West Basin"
+    ],
+    [
+      "Harbor Store",
+      "RUNS_IN",
+      "West Basin"
+    ],
+    [
+      "Sentinel Monitor",
+      "DEPENDS_ON",
+      "Harbor Store"
+    ],
+    [
+      "Sentinel Monitor",
+      "RUNS_IN",
+      "North Quay"
+    ]
+  ],
+  "leadership-2025-04-15.md": [
+    [
+      "Mira Chen",
+      "LEADS",
+      "Edge Reliability"
+    ],
+    [
+      "Owen Park",
+      "LEADS",
+      "Atlas Platform"
+    ],
+    [
+      "Inez Rao",
+      "LEADS",
+      "Data Operations"
+    ],
+    [
+      "Jo Vale",
+      "LEADS",
+      "Risk Engineering"
+    ]
+  ],
+  "triage-2025-07-10.md": [
+    [
+      "Risk Engineering",
+      "OWNS",
+      "Beacon Gateway"
+    ]
+  ],
+  "correction-2025-08-02.md": [
+    [
+      "Risk Engineering",
+      "RETRACTS_OWNERSHIP",
+      "Beacon Gateway"
+    ]
+  ],
+  "operations-2025-05-04.md": [
+    [
+      "Relay Runbook",
+      "DOCUMENTS",
+      "Signal Relay"
+    ],
+    [
+      "Beacon Runbook",
+      "DOCUMENTS",
+      "Beacon Gateway"
+    ],
+    [
+      "Beacon Gateway",
+      "DEPENDS_ON",
+      "Shadow Relay"
+    ],
+    [
+      "Edge Reliability",
+      "SUPPORTS",
+      "Signal Relay"
+    ],
+    [
+      "Atlas Platform",
+      "SUPPORTS",
+      "Harbor Store"
+    ]
+  ],
+  "continuity-2025-05-18.md": [
+    [
+      "Harbor Store",
+      "DEPENDS_ON",
+      "Quay Cache"
+    ],
+    [
+      "Quay Cache",
+      "RUNS_IN",
+      "West Basin"
+    ],
+    [
+      "Harbor",
+      "SUPPORTS",
+      "Quay Cache"
+    ],
+    [
+      "Continuity Plan",
+      "DOCUMENTS",
+      "Harbor Store"
+    ]
+  ]
+}

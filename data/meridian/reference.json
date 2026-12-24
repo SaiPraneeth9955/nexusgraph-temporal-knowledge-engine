@@ -1,0 +1,150 @@
+{
+  "temporal": [
+    {
+      "id": "T01",
+      "question": "Who owns Beacon Gateway before the transfer?",
+      "valid": "2025-03-31",
+      "recorded": "2025-08-20",
+      "owner": "Atlas Platform"
+    },
+    {
+      "id": "T02",
+      "question": "Who owns Beacon Gateway on the transfer date?",
+      "valid": "2025-04-01",
+      "recorded": "2025-08-20",
+      "owner": "Edge Reliability"
+    },
+    {
+      "id": "T03",
+      "question": "Who was listed as owner before the delayed transfer record?",
+      "valid": "2025-05-03",
+      "recorded": "2025-05-03",
+      "owner": "Atlas Platform"
+    },
+    {
+      "id": "T04",
+      "question": "Who owns Beacon Gateway during the disputed period?",
+      "valid": "2025-07-19",
+      "recorded": "2025-07-19",
+      "owner": null,
+      "status": "conflict"
+    },
+    {
+      "id": "T05",
+      "question": "Who owns Beacon Gateway in July after the correction was filed?",
+      "valid": "2025-07-19",
+      "recorded": "2025-08-20",
+      "owner": "Edge Reliability"
+    },
+    {
+      "id": "T06",
+      "question": "Who owns Beacon Gateway before observation begins?",
+      "valid": "2022-04-01",
+      "recorded": "2025-08-20",
+      "owner": null,
+      "status": "missing"
+    }
+  ],
+  "resolution": [
+    [
+      "BGW",
+      "Service",
+      "Beacon Gateway",
+      "Service",
+      true
+    ],
+    [
+      "Beacon Edge",
+      "Service",
+      "BGW",
+      "Service",
+      true
+    ],
+    [
+      "Harbor",
+      "Service",
+      "Harbor Store",
+      "Service",
+      true
+    ],
+    [
+      "Atlas",
+      "Team",
+      "Atlas Platform",
+      "Team",
+      true
+    ],
+    [
+      "Edge SRE",
+      "Team",
+      "Edge Reliability",
+      "Team",
+      true
+    ],
+    [
+      "Risk Eng",
+      "Team",
+      "Risk Engineering",
+      "Team",
+      true
+    ],
+    [
+      "Atlas",
+      "Service",
+      "Atlas",
+      "Team",
+      false
+    ],
+    [
+      "Harbor",
+      "Team",
+      "Harbor",
+      "Service",
+      false
+    ],
+    [
+      "Signal Relay",
+      "Service",
+      "Shadow Relay",
+      "Service",
+      false
+    ],
+    [
+      "Relay",
+      "Service",
+      "Shadow Relay",
+      "Service",
+      false
+    ],
+    [
+      "Beacon Gateway",
+      "Service",
+      "Beacon Runbook",
+      "Document",
+      false
+    ],
+    [
+      "Edge Reliability",
+      "Team",
+      "Risk Engineering",
+      "Team",
+      false
+    ]
+  ],
+  "multiHop": {
+    "question": "Where does the storage service that Signal Relay depends on run?",
+    "answer": "West Basin",
+    "evidence": [
+      [
+        "Signal Relay",
+        "DEPENDS_ON",
+        "Harbor Store"
+      ],
+      [
+        "Harbor Store",
+        "RUNS_IN",
+        "West Basin"
+      ]
+    ]
+  }
+}
